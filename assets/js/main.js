@@ -1,8 +1,10 @@
 /**
- * AUTOPARTES PERÚ - LÓGICA PRINCIPAL DE LA TIENDA
- * Catálogo Virtual de Repuestos Automotrices
+ * ==========================================================================
+ * AUTOPARTES PERÚ - LÓGICA PRINCIPAL (EDICIÓN PREMIUM)
+ * Catálogo Virtual & Tienda de Repuestos Automotrices
  * Integración directa con WhatsApp: +51 973 060 599
  * Dominio: autopartes-peru.com
+ * ==========================================================================
  */
 
 // ==========================================
@@ -11,12 +13,11 @@
 const CONFIG = {
   storeName: "Autopartes Perú",
   domain: "autopartes-peru.com",
-  whatsappNumber: "51973060599", // Número de WhatsApp del cliente
-  currency: "S/",
-  defaultWhatsAppGreeting: "Hola Autopartes Perú, estoy en su tienda virtual y deseo consultar por repuestos."
+  whatsappNumber: "51973060599", // Número oficial de WhatsApp
+  defaultWhatsAppGreeting: "Hola Autopartes Perú, deseo consultar por un repuesto."
 };
 
-// Estado del catálogo y filtros
+// Estado global de filtros y catálogo
 let currentFilters = {
   searchQuery: "",
   category: "todos",
@@ -38,11 +39,11 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // ==========================================
-// HELPERS PARA WHATSAPP
+// HELPERS PARA WHATSAPP (MENSAJES SIMPLES Y DIRECTOS)
 // ==========================================
 function buildWhatsAppUrl(messageText) {
-  const encodedText = encodeURIComponent(messageText);
-  return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodedText}`;
+  const text = messageText || CONFIG.defaultWhatsAppGreeting;
+  return `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }
 
 function openWhatsApp(messageText) {
@@ -50,17 +51,10 @@ function openWhatsApp(messageText) {
   window.open(url, "_blank");
 }
 
-// Genera el mensaje de WhatsApp para un producto individual
+// Mensaje simple y profesional para un producto individual (sin texto excesivo)
 function getSingleProductMessage(product) {
-  return `Hola Autopartes Perú, quiero comprar/cotizar esta pieza:
-
-🔩 *Producto:* ${product.name}
-🔢 *Número de parte:* ${product.partNumber}
-🏷️ *Código OEM:* ${product.oemEquivalent || "Consultar"}
-🚗 *Vehículo:* ${product.compatibility}
-🏭 *Marca del Repuesto:* ${product.partBrand}
-
-¿Tienen disponibilidad en almacén y cuál es el precio para entrega inmediata?`;
+  if (!product) return CONFIG.defaultWhatsAppGreeting;
+  return `Hola Autopartes Perú, deseo consultar por un repuesto: ${product.name} (N° de parte: ${product.partNumber}).`;
 }
 
 // ==========================================
@@ -68,7 +62,7 @@ function getSingleProductMessage(product) {
 // ==========================================
 function renderCategoriesTabs() {
   const tabsContainer = document.getElementById("categoryTabs");
-  if (!tabsContainer) return;
+  if (!tabsContainer || typeof CATEGORIES === "undefined") return;
 
   tabsContainer.innerHTML = CATEGORIES.map(cat => `
     <button class="category-tab ${currentFilters.category === cat.id ? 'active' : ''}" 
@@ -83,26 +77,26 @@ function renderProducts() {
   const grid = document.getElementById("productsGrid");
   const countEl = document.getElementById("resultsCount");
   const activeFilterInfo = document.getElementById("activeFilterInfo");
-  if (!grid) return;
+  if (!grid || typeof PRODUCTS_DATA === "undefined") return;
 
-  // Filtrado
+  // Filtrado reactivo
   const filtered = PRODUCTS_DATA.filter(prod => {
-    // Categoría
+    // 1. Categoría
     if (currentFilters.category !== "todos" && prod.category !== currentFilters.category) {
       return false;
     }
-    // Marca de auto
+    // 2. Marca de auto
     if (currentFilters.brand !== "Todos" && prod.vehicleBrand !== currentFilters.brand) {
       return false;
     }
-    // Búsqueda por texto (Nombre, SKU, OEM, compatibilidad)
+    // 3. Búsqueda por texto (Nombre, SKU, OEM, compatibilidad o marca)
     if (currentFilters.searchQuery.trim() !== "") {
       const q = currentFilters.searchQuery.toLowerCase();
       const matchName = prod.name.toLowerCase().includes(q);
       const matchPart = prod.partNumber.toLowerCase().includes(q);
-      const matchOem = prod.oemEquivalent.toLowerCase().includes(q);
+      const matchOem = (prod.oemEquivalent || "").toLowerCase().includes(q);
       const matchCompat = prod.compatibility.toLowerCase().includes(q);
-      const matchBrand = prod.partBrand.toLowerCase().includes(q);
+      const matchBrand = (prod.partBrand || "").toLowerCase().includes(q);
       if (!matchName && !matchPart && !matchOem && !matchCompat && !matchBrand) {
         return false;
       }
@@ -112,15 +106,15 @@ function renderProducts() {
 
   // Contador de resultados
   if (countEl) {
-    countEl.textContent = `${filtered.length} repuesto${filtered.length === 1 ? '' : 's'} disponible${filtered.length === 1 ? '' : 's'}`;
+    countEl.innerHTML = `Mostrando <strong>${filtered.length}</strong> repuestos disponibles`;
   }
 
-  // Info de filtro activo
+  // Información de filtros activos
   if (activeFilterInfo) {
     let filterTexts = [];
     if (currentFilters.category !== "todos") {
       const catObj = CATEGORIES.find(c => c.id === currentFilters.category);
-      if (catObj) filterTexts.push(`Categoría: ${catObj.name}`);
+      if (catObj) filterTexts.push(`Línea: ${catObj.name}`);
     }
     if (currentFilters.brand !== "Todos") {
       filterTexts.push(`Vehículo: ${currentFilters.brand}`);
@@ -131,10 +125,10 @@ function renderProducts() {
 
     if (filterTexts.length > 0) {
       activeFilterInfo.innerHTML = `
-        <span>Filtros activos:</span>
+        <span class="filter-label-tag">Filtros:</span>
         ${filterTexts.map(t => `<span class="active-filter-badge">${t}</span>`).join("")}
-        <button class="btn-reset-filters" id="btnResetFilters">
-          <i class="fa-solid fa-xmark"></i> Limpiar
+        <button class="btn-reset-filters" id="btnResetFilters" title="Restablecer filtros">
+          <i class="fa-solid fa-rotate-left"></i> Limpiar filtros
         </button>
       `;
       document.getElementById("btnResetFilters")?.addEventListener("click", resetAllFilters);
@@ -143,14 +137,16 @@ function renderProducts() {
     }
   }
 
-  // Si no hay productos
+  // Estado vacío si no hay coincidencias
   if (filtered.length === 0) {
     grid.innerHTML = `
       <div class="catalog-empty">
-        <i class="fa-solid fa-wrench"></i>
-        <h3>No encontramos ese repuesto en el catálogo</h3>
-        <p>No te preocupes, contamos con más de 10,000 números de parte en almacén central. Escríbenos directamente a WhatsApp con el repuesto o código que buscas y te lo cotizamos al instante.</p>
-        <button class="btn-primary-wa" onclick="openWhatsApp('Hola Autopartes Perú, estoy buscando un repuesto que no vi en la web. Mi consulta es: ${encodeURIComponent(currentFilters.searchQuery || 'repuestos')}')">
+        <div class="empty-icon-box">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+        </div>
+        <h3>No encontramos ese repuesto en la lista rápida</h3>
+        <p>Disponemos de más de 10,000 códigos adicionales en bodega central. Contáctanos por WhatsApp con tu número de parte o chasis y te confirmamos disponibilidad en minutos.</p>
+        <button class="btn-primary-wa" onclick="openWhatsApp('${CONFIG.defaultWhatsAppGreeting}')">
           <i class="fa-brands fa-whatsapp"></i> Consultar por WhatsApp
         </button>
       </div>
@@ -158,65 +154,75 @@ function renderProducts() {
     return;
   }
 
-  // Renderizar tarjetas
+  // Renderizar tarjetas con diseño ultra-premium
   grid.innerHTML = filtered.map(prod => `
     <article class="product-card" data-id="${prod.id}">
       <div class="product-image-container">
-        <div class="product-badges">
+        <!-- Badges superiores -->
+        <div class="product-badges-left">
           <span class="badge-stock">
-            <i class="fa-solid fa-circle-check"></i> Stock Disponible
+            <span class="pulse-dot"></span> Stock en Lima
           </span>
           <span class="badge-brand">${prod.vehicleBrand}</span>
         </div>
 
+        <span class="badge-origin">${prod.origin || 'Importado'}</span>
+
+        <!-- Imagen del repuesto -->
         <img src="${prod.image}" 
              alt="${prod.name}" 
              class="product-image" 
              loading="lazy"
              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80';" />
 
-        <button class="btn-quick-view" onclick="openProductModal(${prod.id})" title="Ver ficha técnica">
-          <i class="fa-solid fa-eye"></i>
+        <!-- Botón flotante para ver ficha técnica -->
+        <button class="btn-quick-view" onclick="openProductModal(${prod.id})" title="Ver ficha técnica completa">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
         </button>
       </div>
 
       <div class="product-body">
-        <div class="product-meta">
-          <span class="product-category-name">${prod.categoryLabel}</span>
+        <div class="product-category-meta">
+          <span class="category-pill">${prod.categoryLabel}</span>
+          <span class="brand-origin-text"><i class="fa-solid fa-certificate"></i> ${prod.partBrand}</span>
         </div>
 
-        <div class="part-number-badge" title="Número de Parte">
-          <i class="fa-solid fa-barcode"></i> N° Parte: ${prod.partNumber}
+        <!-- Número de Parte con botón de copiar rápido -->
+        <div class="part-number-chip" title="Número de parte del fabricante">
+          <div class="part-code">
+            <i class="fa-solid fa-barcode"></i>
+            <span>N° PARTE: <strong>${prod.partNumber}</strong></span>
+          </div>
+          <button class="btn-copy-sku" onclick="copyPartNumber('${prod.partNumber}', this)" title="Copiar número de parte">
+            <i class="fa-regular fa-copy"></i>
+          </button>
         </div>
 
         <h3 class="product-title" title="${prod.name}">
           ${prod.name}
         </h3>
 
-        <div class="product-compatibility" title="Compatibilidad">
+        <div class="product-compat-box">
           <i class="fa-solid fa-car-side"></i>
           <span>${prod.compatibility}</span>
         </div>
 
-        <div class="product-origin">
-          <i class="fa-solid fa-shield-halved"></i>
-          <span>${prod.partBrand}</span>
+        <div class="product-footer-notice">
+          <i class="fa-solid fa-shield-check"></i> Garantía y Asesoría Técnica Inmediata
         </div>
 
-        <div class="quote-notice">
-          <i class="fa-solid fa-tag"></i> Cotización inmediata por WhatsApp
-        </div>
-
+        <!-- Acciones del repuesto -->
         <div class="product-actions">
-          <button class="btn-card-wa" onclick="quoteSingleProduct(${prod.id})">
-            <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+          <button class="btn-card-wa" onclick="quoteSingleProduct(${prod.id})" title="Enviar consulta simple por WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Cotizar por WhatsApp</span>
           </button>
           
           <div class="card-action-subrow">
             <button class="btn-card-details" onclick="openProductModal(${prod.id})">
               <i class="fa-solid fa-circle-info"></i> Ficha Técnica
             </button>
-            <button class="btn-card-add" onclick="addToQuoteList(${prod.id})">
+            <button class="btn-card-add" onclick="addToQuoteList(${prod.id})" title="Agregar a tu lista de cotización múltiple">
               <i class="fa-solid fa-plus"></i> Añadir a Lista
             </button>
           </div>
@@ -224,6 +230,28 @@ function renderProducts() {
       </div>
     </article>
   `).join("");
+}
+
+// ==========================================
+// COPIAR NÚMERO DE PARTE
+// ==========================================
+function copyPartNumber(partNumber, btn) {
+  if (!navigator.clipboard) {
+    showToast(`N° de parte: ${partNumber}`);
+    return;
+  }
+  navigator.clipboard.writeText(partNumber).then(() => {
+    if (btn) {
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = `<i class="fa-solid fa-check" style="color:#10B981;"></i>`;
+      setTimeout(() => {
+        btn.innerHTML = originalHTML;
+      }, 1800);
+    }
+    showToast(`Copiado al portapapeles: ${partNumber}`);
+  }).catch(() => {
+    showToast(`N° de parte: ${partNumber}`);
+  });
 }
 
 // ==========================================
@@ -264,9 +292,9 @@ function openProductModal(productId) {
       </div>
       <div class="modal-info-col">
         <div class="modal-badge-group">
-          <span class="badge-stock"><i class="fa-solid fa-circle-check"></i> ${prod.stock}</span>
+          <span class="badge-stock"><span class="pulse-dot"></span> ${prod.stock}</span>
           <span class="badge-brand">${prod.vehicleBrand}</span>
-          <span class="badge-brand" style="background:#0284C7">${prod.origin}</span>
+          <span class="badge-origin-pill">${prod.origin || 'Importación Certificada'}</span>
         </div>
 
         <h2 class="modal-title">${prod.name}</h2>
@@ -278,7 +306,7 @@ function openProductModal(productId) {
           </div>
           <div class="modal-part-item">
             <span>Código OEM Reemplazo:</span>
-            <strong>${prod.oemEquivalent || "Directo OEM"}</strong>
+            <strong>${prod.oemEquivalent || "Equivalente Directo"}</strong>
           </div>
         </div>
 
@@ -291,11 +319,11 @@ function openProductModal(productId) {
               <td><strong>${prod.compatibility}</strong></td>
             </tr>
             <tr>
-              <td>Marca del Repuesto:</td>
+              <td>Marca del Fabricante:</td>
               <td><strong>${prod.partBrand}</strong></td>
             </tr>
             <tr>
-              <td>Estado:</td>
+              <td>Condición:</td>
               <td><strong>${prod.condition}</strong></td>
             </tr>
             ${specsRows}
@@ -303,11 +331,12 @@ function openProductModal(productId) {
         </table>
 
         <div class="modal-actions">
-          <button class="btn-card-wa" style="flex:1; padding:0.9rem;" onclick="quoteSingleProduct(${prod.id})">
-            <i class="fa-brands fa-whatsapp"></i> Cotizar este Repuesto por WhatsApp
+          <button class="btn-card-wa modal-wa-btn" onclick="quoteSingleProduct(${prod.id})">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Consultar este Repuesto por WhatsApp</span>
           </button>
-          <button class="btn-outline-catalog" style="color:var(--color-primary); border-color:var(--color-border);" onclick="addToQuoteList(${prod.id})">
-            <i class="fa-solid fa-plus"></i> Añadir
+          <button class="btn-outline-catalog modal-add-btn" onclick="addToQuoteList(${prod.id})">
+            <i class="fa-solid fa-plus"></i> Añadir a Lista
           </button>
         </div>
       </div>
@@ -349,7 +378,7 @@ function addToQuoteList(productId) {
 
   saveQuoteList();
   updateQuoteBadge();
-  showToast(`✅ "${prod.name}" añadido a tu lista de cotización`);
+  showToast(`Añadido: "${prod.name}"`);
 }
 
 function removeFromQuoteList(productId) {
@@ -424,7 +453,7 @@ function renderQuoteDrawer() {
       <div class="drawer-empty">
         <i class="fa-solid fa-basket-shopping"></i>
         <h4>Tu lista de cotización está vacía</h4>
-        <p>Navega por nuestro catálogo y añade los repuestos que necesitas para cotizarlos todos juntos en un solo mensaje de WhatsApp.</p>
+        <p>Explora el catálogo y añade los repuestos que necesitas para cotizarlos juntos de forma directa por WhatsApp.</p>
       </div>
     `;
     if (footerBtn) footerBtn.style.display = "none";
@@ -457,15 +486,15 @@ function renderQuoteDrawer() {
   `;
 }
 
+// Mensaje simple y limpio para la lista de cotización
 function sendAllQuoteToWhatsApp() {
   if (quoteList.length === 0) return;
 
-  let message = `Hola Autopartes Perú, deseo cotizar la siguiente lista de repuestos:\n\n`;
-  quoteList.forEach((item, index) => {
-    message += `${index + 1}) *${item.name}*\n   • N° de Parte: ${item.partNumber}\n   • Cantidad: ${item.qty} unidad(es)\n\n`;
-  });
-  message += `¿Tienen disponibilidad en almacén Lima y cuánto es el total con despacho a mi ciudad?`;
+  const itemsSummary = quoteList
+    .map((item, index) => `${index + 1}. ${item.name} (N°: ${item.partNumber}) x${item.qty}`)
+    .join("\n");
 
+  const message = `Hola Autopartes Perú, deseo consultar por esta lista de repuestos:\n\n${itemsSummary}`;
   openWhatsApp(message);
 }
 
@@ -484,7 +513,7 @@ function showToast(text) {
   toast.classList.add("active");
   setTimeout(() => {
     toast.classList.remove("active");
-  }, 2800);
+  }, 2600);
 }
 
 // ==========================================
@@ -501,7 +530,6 @@ function setupEventListeners() {
       if (clearHeaderSearch) {
         clearHeaderSearch.classList.toggle("active", val.length > 0);
       }
-      // Sincronizar con el input del catálogo
       const catalogSearch = document.getElementById("catalogSearchInput");
       if (catalogSearch) catalogSearch.value = val;
       renderProducts();
@@ -539,7 +567,7 @@ function setupEventListeners() {
     });
   });
 
-  // Filtro de Categorías (Delegación de eventos)
+  // Filtro de Categorías
   const tabsContainer = document.getElementById("categoryTabs");
   if (tabsContainer) {
     tabsContainer.addEventListener("click", (e) => {
@@ -552,7 +580,7 @@ function setupEventListeners() {
     });
   }
 
-  // Clic en tarjetas de categorías de la sección superior
+  // Clic en tarjetas de categorías
   const categoryCards = document.querySelectorAll(".category-card");
   categoryCards.forEach(card => {
     card.addEventListener("click", () => {
@@ -561,7 +589,6 @@ function setupEventListeners() {
       currentFilters.category = catId;
       renderCategoriesTabs();
       renderProducts();
-      // Scroll suave a catálogo
       document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth" });
     });
   });
@@ -579,19 +606,17 @@ function setupEventListeners() {
       currentFilters.category = catVal;
       currentFilters.searchQuery = queryVal;
 
-      // Actualizar píldoras de marca
       brandPills.forEach(p => {
         p.classList.toggle("active", p.getAttribute("data-brand") === brandVal);
       });
 
       renderCategoriesTabs();
       renderProducts();
-
       document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth" });
     });
   }
 
-  // Formulario Cotiza con tu VIN / Chasis
+  // Formulario Cotiza con tu VIN / Chasis (Mensaje conciso)
   const vinForm = document.getElementById("vinQuoteForm");
   if (vinForm) {
     vinForm.addEventListener("submit", (e) => {
@@ -601,30 +626,20 @@ function setupEventListeners() {
       const year = document.getElementById("vinYear")?.value || "";
       const vinNumber = document.getElementById("vinCode")?.value || "";
       const partsNeeded = document.getElementById("vinParts")?.value || "";
-      const city = document.getElementById("vinCity")?.value || "Lima";
 
-      const message = `Hola Autopartes Perú, deseo cotizar repuestos con mi N° de VIN / Chasis:
-
-🚗 *Vehículo:* ${brand} ${model} (Año: ${year})
-🔑 *N° de Chasis / VIN:* ${vinNumber}
-📍 *Destino:* ${city}
-🔩 *Repuestos que necesito:*
-${partsNeeded}
-
-Por favor verifiquen con su sistema si tienen stock exacto compatible con mi número de chasis. ¡Gracias!`;
-
+      const message = `Hola Autopartes Perú, deseo consultar por un repuesto para ${brand} ${model} (Año: ${year}, VIN: ${vinNumber}): ${partsNeeded}.`;
       openWhatsApp(message);
     });
   }
 
-  // Botón Carrito de Cotización en Header
+  // Drawer Carrito
   document.getElementById("btnOpenQuoteCart")?.addEventListener("click", openQuoteDrawer);
   document.getElementById("btnCloseDrawer")?.addEventListener("click", closeQuoteDrawer);
   document.getElementById("drawerOverlay")?.addEventListener("click", closeQuoteDrawer);
   document.getElementById("btnSendAllWa")?.addEventListener("click", sendAllQuoteToWhatsApp);
   document.getElementById("btnClearCart")?.addEventListener("click", clearQuoteList);
 
-  // Modal Cerrar
+  // Modal Detalle
   document.getElementById("btnCloseModal")?.addEventListener("click", closeProductModal);
   document.getElementById("productModal")?.addEventListener("click", (e) => {
     if (e.target.id === "productModal") closeProductModal();
@@ -682,7 +697,6 @@ function setupFaqAccordion() {
     const questionBtn = item.querySelector(".faq-question");
     questionBtn?.addEventListener("click", () => {
       const isActive = item.classList.contains("active");
-      // Cerrar los demás
       faqItems.forEach(other => other.classList.remove("active"));
       if (!isActive) {
         item.classList.add("active");
