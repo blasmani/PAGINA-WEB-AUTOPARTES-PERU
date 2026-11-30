@@ -322,6 +322,7 @@ body.menu-open { overflow: hidden; }
   filter: blur(30px); will-change: transform;
 }
 .hero-content { max-width: 680px; }
+.hero .display { font-size: clamp(40px, 5.4vw, 78px); } /* dos líneas en laptop: héroe más bajo y la foto completa a la derecha */
 .hero .display .accent { color: var(--color-accent); }
 .hero .intro { max-width: 560px; }
 
@@ -362,11 +363,26 @@ body.menu-open { overflow: hidden; }
   background: var(--accent-on-dark); animation: cue 1.8s var(--ease-out) infinite;
 }
 @keyframes cue { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(12px); } }
-@media (max-width: 720px) {
-  .hero { min-height: 0; padding-top: 48px; }
-  .hero-bg { object-position: 50% 100%; opacity: .7; }
-  .hero-shade { background: linear-gradient(180deg, rgba(2, 6, 23, .7) 0%, rgba(2, 6, 23, .55) 35%, rgba(2, 6, 23, .85) 75%, var(--dark-0)); }
+/* Celular y tablet vertical: el texto arriba sobre fondo oscuro y la foto completa debajo,
+   así los vehículos y sus marcas se ven nítidos en vez de quedar oscurecidos detrás del texto. */
+@media (max-width: 720px), (max-width: 1100px) and (orientation: portrait) {
+  .hero {
+    --hero-img-h: 62vw;
+    display: block; min-height: 0;
+    padding: clamp(36px, 7vw, 64px) 0 calc(var(--hero-img-h) - 28px);
+    background: radial-gradient(120% 55% at 100% 0%, rgba(220, 38, 38, .16), rgba(220, 38, 38, 0) 62%), var(--dark-0);
+  }
+  .hero-layer { inset: auto 0 0 0; height: var(--hero-img-h); transform: none !important; }
+  .hero-bg { object-position: 60% 55%; }
+  .hero-shade {
+    inset: auto 0 0 0; height: var(--hero-img-h);
+    background: linear-gradient(180deg, var(--dark-0) 0%, rgba(2, 6, 23, .55) 12%, rgba(2, 6, 23, 0) 30%, rgba(2, 6, 23, 0) 78%, rgba(2, 6, 23, .55) 100%);
+  }
   .scroll-cue { display: none; }
+}
+@media (max-width: 720px) {
+  .hero { --hero-img-h: 92vw; }
+  .hero-bg { object-position: 50% 50%; }
 }
 
 /* Franja de propuesta de valor (sobre el borde del hero) */
@@ -442,13 +458,17 @@ body.menu-open { overflow: hidden; }
   .bento { grid-template-columns: repeat(2, 1fr); }
   .tile-xl { grid-column: span 2; grid-row: span 1; min-height: 300px; }
   .tile-tall { grid-row: span 1; }
+  /* "Catálogo completo" ocupa la fila entera para no dejar un hueco en la cuadrícula de 2 columnas */
+  .tile-plain { grid-column: 1 / -1; min-height: 150px; }
+  .tile-plain .tile-count { font-size: 48px; }
 }
 @media (max-width: 520px) {
   .bento { gap: 12px; grid-auto-rows: minmax(190px, auto); }
   .tile { min-height: 190px; padding: 16px; border-radius: 18px; }
   .tile h3 { font-size: 18px; }
   .tile p { display: none; }
-  .tile-xl p { display: block; font-size: 14px; }
+  .tile-xl p, .tile-plain p { display: block; font-size: 14px; }
+  .tile-plain .tile-count { font-size: 44px; }
   .tile-tag { top: 12px; left: 12px; }
   .tile-go { right: 12px; bottom: 12px; width: 32px; height: 32px; }
 }
@@ -716,7 +736,11 @@ body.menu-open { overflow: hidden; }
 .wa-bubble button { position: absolute; top: 6px; right: 6px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: #94A3B8; }
 .wa-bubble button:hover { background: var(--color-muted); color: var(--color-foreground); }
 .wa-bubble .ic { font-size: 14px; }
-@media (max-width: 560px) { .wa-float { right: 14px; bottom: 14px; } .wa-bubble { max-width: 200px; } }
+@media (max-width: 560px) {
+  .wa-float { right: 14px; bottom: 14px; } .wa-bubble { max-width: 200px; }
+  /* espacio para que el botón flotante de WhatsApp no tape las últimas líneas del pie */
+  .footer { padding-bottom: 92px; }
+}
 
 /* ==========================================================================
    PANEL (Tu lista), MODAL (ficha) y TOAST
@@ -855,7 +879,7 @@ body.menu-open { overflow: hidden; }
 .grid-products .empty { grid-column: 1 / -1; background: #fff; border: 1px dashed var(--color-border); border-radius: var(--r-lg); }
 @media (max-width: 560px) {
   .toolbar-row { gap: 8px; }
-  .toolbar-row .select-pill { flex: 0 1 auto; max-width: 42%; padding-left: 14px; padding-right: 32px; background-position: right 10px center; }
+  .toolbar-row .select-pill { flex: 0 0 auto; width: 116px; padding-left: 14px; padding-right: 30px; background-position: right 10px center; text-overflow: ellipsis; }
   .search { padding-left: 14px; }
   .grid-products { grid-template-columns: 1fr 1fr; gap: 12px; }
   .grid-products .p-body { padding: 12px 12px 14px; gap: 6px; }

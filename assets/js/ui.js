@@ -444,7 +444,9 @@
         entries.forEach(function (en) {
           if (en.isIntersecting) { en.target.classList.add("in"); revealIO.unobserve(en.target); }
         });
-      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+      // threshold 0: basta con que asome dentro de la pantalla. Con un porcentaje, las grillas largas
+      // (24 productos en 2 columnas en celular) no llegaban a mostrarse hasta hacer scroll.
+      }, { rootMargin: "0px 0px -6% 0px", threshold: 0 });
     }
     observeReveal();
   }

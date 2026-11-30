@@ -27,7 +27,7 @@
     AP.categories().map(function (c) { return '<button class="chip" type="button" data-cat="' + c.id + '">' + esc(c.name) + "</button>"; }).join("");
 
   var brands = (typeof VEHICLE_BRANDS !== "undefined" ? VEHICLE_BRANDS : ["Todos"]).filter(function (b) { return b !== "Todos"; });
-  brandSel.innerHTML = '<option value="Todos">Marca: todas</option>' +
+  brandSel.innerHTML = '<option value="Todos">Marca</option>' +
     brands.map(function (b) { return '<option value="' + esc(b) + '">' + esc(b) + "</option>"; }).join("");
   if (brands.indexOf(state.marca) === -1) state.marca = "Todos";
 

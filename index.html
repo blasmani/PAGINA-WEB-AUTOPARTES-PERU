@@ -87,6 +87,7 @@
       <div class="hero-layer" data-parallax="0.14" aria-hidden="true">
         <picture>
           <source media="(max-width: 720px)" srcset="assets/images/hero/portada-movil.webp">
+          <source media="(max-width: 1100px) and (orientation: portrait)" srcset="assets/images/hero/portada-tablet.webp">
           <img class="hero-bg" src="assets/images/hero/portada-1400.webp" srcset="assets/images/hero/portada-1400.webp 1400w, assets/images/hero/portada-2400.webp 2400w" sizes="100vw" alt="" fetchpriority="high">
         </picture>
       </div>
@@ -105,7 +106,7 @@
           <form class="hero-search" id="heroSearch" role="search" action="catalogo.html">
             <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
             <label class="sr-only" for="heroQ">Buscar repuesto</label>
-            <input id="heroQ" name="q" type="search" placeholder="N° de parte, repuesto o modelo" autocomplete="off" enterkeyhint="search">
+            <input id="heroQ" name="q" type="search" placeholder="Repuesto, código o modelo" autocomplete="off" enterkeyhint="search">
             <button type="submit" aria-label="Buscar"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           </form>
           <p class="hero-hints">Prueba:
