@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bujía de encendido">
+  <defs>
+    <linearGradient id="porc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#E5E5EA"/><stop offset="1" stop-color="#B9B9BF"/>
+    </linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F5F7"/><stop offset=".35" stop-color="#C7C7CC"/><stop offset=".6" stop-color="#8E8E93"/><stop offset=".85" stop-color="#C7C7CC"/><stop offset="1" stop-color="#6E6E73"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6B78"/><stop offset=".5" stop-color="#E61E38"/><stop offset="1" stop-color="#9E0B20"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF4D5E" stop-opacity=".75"/><stop offset="1" stop-color="#FF4D5E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="232" rx="160" ry="10" fill="url(#sh)"/>
+  <rect x="34" y="140" width="26" height="20" rx="5" fill="url(#st)"/>
+  <rect x="56" y="132" width="142" height="36" rx="14" fill="url(#porc)"/>
+  <g fill="url(#porc)" stroke="#C7C7CC" stroke-width=".8">
+    <rect x="66" y="128" width="8" height="44" rx="4"/><rect x="81" y="128" width="8" height="44" rx="4"/>
+    <rect x="96" y="128" width="8" height="44" rx="4"/><rect x="111" y="128" width="8" height="44" rx="4"/>
+  </g>
+  <rect x="142" y="132" width="12" height="36" fill="url(#red)"/>
+  <rect x="196" y="114" width="56" height="72" rx="4" fill="url(#st)"/>
+  <path d="M196 137H252M196 163H252" stroke="#000" stroke-opacity=".18" stroke-width="1.2"/>
+  <path d="M196 139H252" stroke="#fff" stroke-opacity=".6"/>
+  <rect x="252" y="127" width="10" height="46" fill="url(#st)"/>
+  <rect x="262" y="123" width="6" height="54" rx="2" fill="#8E8E93"/>
+  <rect x="268" y="134" width="62" height="32" fill="url(#st)"/>
+  <path d="M274 134l-4 32M280 134l-4 32M286 134l-4 32M292 134l-4 32M298 134l-4 32M304 134l-4 32M310 134l-4 32M316 134l-4 32M322 134l-4 32M328 134l-4 32" stroke="#5A5A5F" stroke-opacity=".65" stroke-width="1.6"/>
+  <circle cx="347" cy="150" r="16" fill="url(#glow)"/>
+  <rect x="330" y="145" width="9" height="10" fill="#E5E5EA"/>
+  <rect x="339" y="148" width="8" height="4" fill="#8E8E93"/>
+  <path d="M330 137H353V148" fill="none" stroke="#8E8E93" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

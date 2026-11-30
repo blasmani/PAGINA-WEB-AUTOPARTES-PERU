@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Faro delantero LED">
+  <defs>
+    <linearGradient id="housing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A3A3C"/><stop offset=".5" stop-color="#1D1D1F"/><stop offset="1" stop-color="#0B0B0C"/>
+    </linearGradient>
+    <linearGradient id="trim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F5F7"/><stop offset=".5" stop-color="#8E8E93"/><stop offset="1" stop-color="#D1D1D6"/>
+    </linearGradient>
+    <radialGradient id="chrome" cx=".4" cy=".35" r=".7">
+      <stop offset="0" stop-color="#F5F5F7"/><stop offset=".55" stop-color="#8E8E93"/><stop offset="1" stop-color="#2C2C2E"/>
+    </radialGradient>
+    <radialGradient id="lens" cx=".36" cy=".34" r=".75">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".22" stop-color="#CFD9E3"/><stop offset=".65" stop-color="#3A4A5A"/><stop offset="1" stop-color="#0B0F14"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+    <radialGradient id="sh" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="205" cy="256" rx="150" ry="11" fill="url(#sh)"/>
+  <path d="M78 100C82 86 96 80 114 80L318 76C338 76 352 90 348 110L334 190C331 206 318 216 302 216L104 220C84 220 70 206 70 186Z" fill="url(#housing)" stroke="url(#trim)" stroke-width="3"/>
+  <path d="M112 90L210 87L176 140L104 152Z" fill="#fff" fill-opacity=".06"/>
+  <circle cx="142" cy="152" r="48" fill="url(#chrome)"/>
+  <circle cx="142" cy="152" r="34" fill="#0B0B0C"/>
+  <circle cx="142" cy="152" r="31" fill="url(#lens)"/>
+  <circle cx="142" cy="152" r="31" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="2"/>
+  <ellipse cx="131" cy="140" rx="9" ry="5" fill="#fff" fill-opacity=".75" transform="rotate(-30 131 140)"/>
+  <rect x="210" y="120" width="104" height="58" rx="20" fill="url(#chrome)"/>
+  <rect x="216" y="126" width="92" height="46" rx="16" fill="#161617"/>
+  <g fill="#fff"><circle cx="238" cy="149" r="7"/><circle cx="262" cy="149" r="7"/><circle cx="286" cy="149" r="7"/></g>
+  <g fill="#fff" fill-opacity=".35" filter="url(#blur)"><circle cx="238" cy="149" r="10"/><circle cx="262" cy="149" r="10"/><circle cx="286" cy="149" r="10"/></g>
+  <path d="M102 203C162 201 252 197 314 191" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round" filter="url(#blur)"/>
+  <path d="M102 203C162 201 252 197 314 191" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M98 90C150 85 260 82 322 82" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

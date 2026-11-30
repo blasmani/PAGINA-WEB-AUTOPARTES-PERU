@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pistón y biela de motor">
+  <defs>
+    <linearGradient id="al" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A1A1A6"/><stop offset=".35" stop-color="#F5F5F7"/><stop offset=".62" stop-color="#D2D2D7"/><stop offset="1" stop-color="#8E8E93"/>
+    </linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F5F7"/><stop offset=".4" stop-color="#C7C7CC"/><stop offset=".7" stop-color="#9A9AA0"/><stop offset="1" stop-color="#6E6E73"/>
+    </linearGradient>
+    <linearGradient id="dm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3A3A3C"/><stop offset=".4" stop-color="#8E8E93"/><stop offset=".65" stop-color="#5A5A5F"/><stop offset="1" stop-color="#2C2C2E"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6B78"/><stop offset=".5" stop-color="#E61E38"/><stop offset="1" stop-color="#9E0B20"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".5" cy=".5" r=".5">
+      <stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </radialGradient>
+    <radialGradient id="sh" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="284" rx="90" ry="9" fill="url(#sh)"/>
+  <path d="M187 128L176 216H224L213 128Z" fill="url(#dm)"/>
+  <path d="M195 142L190 206H210L205 142Z" fill="#000" fill-opacity=".28"/>
+  <circle cx="200" cy="238" r="40" fill="url(#st)"/>
+  <circle cx="200" cy="238" r="40" fill="url(#face)"/>
+  <circle cx="200" cy="238" r="26" fill="#1D1D1F"/>
+  <circle cx="200" cy="238" r="26" fill="none" stroke="url(#red)" stroke-width="5"/>
+  <circle cx="200" cy="238" r="18" fill="#0B0B0C"/>
+  <path d="M160 238h12M228 238h12" stroke="#3A3A3C" stroke-width="2"/>
+  <circle cx="170" cy="254" r="4" fill="#6E6E73"/><circle cx="230" cy="254" r="4" fill="#6E6E73"/>
+  <path d="M140 58Q200 38 260 58V140Q260 148 252 148H148Q140 148 140 140Z" fill="url(#al)"/>
+  <path d="M140 58Q200 38 260 58" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+  <g stroke-width="3.5" stroke="#3A3A3C"><path d="M140 70H260"/><path d="M140 82H260"/><path d="M140 94H260"/></g>
+  <g stroke-width="1" stroke="#fff" stroke-opacity=".7"><path d="M140 73H260"/><path d="M140 85H260"/><path d="M140 97H260"/></g>
+  <rect x="140" y="104" width="120" height="44" fill="#000" fill-opacity=".05"/>
+  <circle cx="200" cy="124" r="15" fill="url(#st)" stroke="#8E8E93"/>
+  <circle cx="200" cy="124" r="8" fill="#2C2C2E"/>
+</svg>

@@ -1,7 +1,14 @@
 /**
- * Base de Datos de Productos - AUTOPARTES PERÚ
- * Catálogo Virtual de Repuestos Automotrices
- * (No incluye precios - Diseñado para cotización directa por WhatsApp)
+ * AUTOPARTES PERÚ — Catálogo de repuestos
+ * --------------------------------------------------------------------------
+ * Sin precios: cada repuesto se cotiza por WhatsApp.
+ *
+ * FOTOS: cada producto tiene una foto de estudio en assets/images/productos/
+ * (imágenes ilustrativas de piezas nuevas). Para usar tu propia foto,
+ * súbela a esa carpeta y cambia la ruta, por ejemplo:
+ *   image: "assets/images/productos/pastillas-hilux.jpg"
+ * Recomendado: 4:3, buena luz, 1200 px de ancho. Si dejas image: "" se
+ * muestra la ilustración de la categoría.
  */
 
 const PRODUCTS_DATA = [
@@ -19,7 +26,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / 100% Original Sellado",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1600790142055-619df03207e6?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/01-pastillas-freno-ceramicas.webp",
     description: "Juego de 4 pastillas de freno delanteras cerámicas de coeficiente de fricción superior. Fórmula libre de asbesto con láminas antirruido de triple capa. Menor emisión de polvo y máxima respuesta de frenado a altas temperaturas.",
     specs: {
       "Posición": "Delantera (Ruedas izquierda y derecha)",
@@ -42,7 +49,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Sellado en Caja",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/02-amortiguador-delantero.webp",
     description: "Amortiguador bitubo cargado con gas nitrógeno patentado. Restaura la estabilidad original de marcha, reduce el bamboleo en curvas y optimiza el agarre de neumáticos en pistas peruanas.",
     specs: {
       "Tipo": "Bitubo presurizado con nitrógeno",
@@ -65,7 +72,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Kit Sellado",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/03-kit-embrague-hilux.webp",
     description: "Kit de embrague reforzado de alta durabilidad para trabajo pesado, minería o transporte. Diseñado por el proveedor original de Toyota Japón para acoplamiento suave y sin trepidación.",
     specs: {
       "Contenido": "Plato de presión + Disco reforzado + Rodamiento collarín",
@@ -88,7 +95,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Blister x 4 unidades",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/04-bujias-iridio.webp",
     description: "Electrodo central de iridio ultrafino de 0.7mm con punta de platino en el electrodo de tierra. Brinda chispa potente, aceleración inmediata y ahorro de combustible hasta por 100,000 km.",
     specs: {
       "Tipo de Electrodo": "Iridio / Platino Laser",
@@ -111,7 +118,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Par en caja anticorrosión",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1598460678229-79a6cb6e77cf?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/05-discos-freno-ventilados.webp",
     description: "Par de discos ventilados de fundición gris de alto carbono para disipación ultra rápida del calor. Resistentes al alabeo y con recubrimiento protector anticorrosión.",
     specs: {
       "Tipo": "Ventilado con aletas direccionales",
@@ -134,7 +141,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con sello de fábrica",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1635770311750-9831969a5e2f?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/06-filtro-aceite.webp",
     description: "Filtro de aceite con papel celulósico sintético de alta densidad. Retiene hasta el 99% de partículas dañinas y cuenta con válvula de alivio calibrada a presión de fábrica.",
     specs: {
       "Tipo": "Blindado roscado con válvula antirretorno",
@@ -157,7 +164,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con empaque incluido",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/07-bomba-agua.webp",
     description: "Bomba de refrigeración de alto caudal con rodamiento sellado y turbina balanceada para prevenir cavitación y sobrecalentamiento en climas exigentes.",
     specs: {
       "Cuerpo": "Aluminio fundido de alta resistencia",
@@ -180,7 +187,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Kit Sellado",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/08-kit-distribucion.webp",
     description: "Kit completo de faja de distribución reforzada en HNBR resistente al calor y aceite de motor, junto con rodamiento templador automático para máxima seguridad motriz.",
     specs: {
       "Faja": "127 Dientes perfil curvo de alta resistencia",
@@ -203,7 +210,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / En empaque original",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1629897048514-3dd7414fe72a?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/09-bobina-encendido.webp",
     description: "Bobina tipo lápiz de alta energía que elimina fallas de cilindro (misfires), tirones al acelerar y luz de Check Engine. Diseñada para trabajar con bujías de iridio.",
     specs: {
       "Conector": "3 pines estándar OEM",
@@ -226,7 +233,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con protección UV en mica",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/10-faro-delantero-led.webp",
     description: "Óptica delantera con mica de policarbonato reforzada y tratamiento anti-amarillamiento por radiación solar. Alineación milimétrica para foco H4/LED y luz diurna.",
     specs: {
       "Lado": "Disponible Derecho (Copiloto) e Izquierdo (Piloto)",
@@ -249,7 +256,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Grabado original 555 en relieve",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/11-terminales-rotulas.webp",
     description: "Terminales exteriores de acero forjado en caliente con guardapolvos de cloropreno reforzado. Suaviza la dirección, elimina ruidos y evita el desgaste prematuro de llantas.",
     specs: {
       "Material": "Acero cromo-molibdeno forjado",
@@ -272,7 +279,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con o-ring de tapa",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1558441719-743f545fca9b?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/12-filtro-combustible-diesel.webp",
     description: "Elemento filtrante microporoso para separar agua e impurezas del diésel B5 peruano. Protege los inyectores Common Rail de alta presión (hasta 2000 bar).",
     specs: {
       "Eficiencia": "Separación de agua hasta 99.8%",
@@ -295,7 +302,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con bocinas y rótula prensadas",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/13-trapecio-suspension.webp",
     description: "Brazo de suspensión inferior estampado en chapa de acero de alta ductilidad. Viene equipado con bujes de caucho vulcanizado y rótula blindada listo para montaje directo.",
     specs: {
       "Posición": "Delantero Inferior Izquierdo / Derecho",
@@ -318,7 +325,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / En caja precintada",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/14-kit-embrague-compacto.webp",
     description: "Kit de embrague ultra suave para conducción en tráfico limeño. Reduce el esfuerzo en el pedal de embrague hasta un 25% y proporciona arranques progresivos sin vibraciones.",
     specs: {
       "Diámetro del disco": "180 mm con resortes de torsión reforzados",
@@ -341,7 +348,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con polea unidireccional instalada",
     stock: "Disponible en Almacén Lima",
     featured: true,
-    image: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/15-alternador.webp",
     description: "Alternador electrónico con regulador de voltaje incorporado y rectificador de 6 diodos avalanche. Proporciona carga estable para aire acondicionado, audio y accesorios.",
     specs: {
       "Amperaje": "90 Amperios a 12V",
@@ -364,7 +371,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Juego de 4 piezas",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1600790142055-619df03207e6?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/16-pastillas-freno-suv.webp",
     description: "Pastillas formuladas específicamente para SUVs con excelente mordida inicial tanto en frío como en caliente. Protegen los discos de rayaduras y evitan chillidos molestos.",
     specs: {
       "Posición": "Eje Delantero",
@@ -387,7 +394,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Par en caja",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/17-amortiguadores-traseros.webp",
     description: "Par de amortiguadores monotubo y bitubo de alto rendimiento reforzados para soportar carga pesada y rutas de trocha o puna. Evitan la fatiga de muelles y mejoran la estabilidad.",
     specs: {
       "Posición": "Trasero Derecho e Izquierdo",
@@ -410,7 +417,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Empacado herméticamente",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1635770311750-9831969a5e2f?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/18-filtro-aire.webp",
     description: "Filtro de aire con micropliegues ignífugos de alta retención. Asegura un caudal de aire limpio al turbocompresor evitando el ingreso de polvo de carretera y pérdida de potencia.",
     specs: {
       "Tipo": "Panel rectangular con junta de poliuretano elástica",
@@ -433,7 +440,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con arnés y focos",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/19-faro-posterior-led.webp",
     description: "Calavera / faro posterior con tubos guía de luz LED de alta visibilidad diurna y nocturna. Fabricado con acrílico de alta resistencia a impactos y filtración de agua.",
     specs: {
       "Lado": "Trasero Derecho (Copiloto)",
@@ -456,7 +463,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Con recubrimiento Viton",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/20-empaquetadura-culata.webp",
     description: "Junta de culata de acero multicapa con reborde grabado a láser y sellado de fluoroelastómero. Soporta altas compresiones, temperatura extrema y evita fugas de refrigerante y aceite.",
     specs: {
       "Material": "MLS (Multi-Layer Steel)",
@@ -479,7 +486,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / En caja Denso Original",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/21-arrancador.webp",
     description: "Motor de arranque planetario de alta potencia diseñado para arranques rápidos incluso en temperaturas bajo cero en zonas andinas de altura en el Perú.",
     specs: {
       "Potencia": "2.2 kW a 12 Voltios",
@@ -502,7 +509,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Precintada",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/22-faja-serpentina.webp",
     description: "Faja estriada fabricada en caucho EPDM resistente a cuarteaduras, ozono y altas revoluciones continuas. Elimina chillidos y asegura el arrastre del alternador y compresor de A/C.",
     specs: {
       "Medida": "7 canales x 1515 mm de longitud",
@@ -525,7 +532,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Sellado",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1635770311750-9831969a5e2f?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/23-filtro-cabina.webp",
     description: "Filtro de habitáculo multicapa con carbón activado que neutraliza malos olores, humo de diésel, polen y alérgenos dentro del habitáculo vehicular.",
     specs: {
       "Material": "Fleece electrostático con capa de carbón activado virgen",
@@ -548,7 +555,7 @@ const PRODUCTS_DATA = [
     condition: "Nuevo / Kit completo con switch para tablero",
     stock: "Disponible en Almacén Lima",
     featured: false,
-    image: "https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=700&q=80",
+    image: "assets/images/productos/24-kit-neblineros.webp",
     description: "Kit completo de faros neblineros con carcasa impermeable IP67, biseles en acabado negro piano, switch original para tablero y cableado con fusible y relé de protección.",
     specs: {
       "Contenido": "2 faros + 2 biseles + 1 ramal completo + 1 switch interior",
@@ -571,14 +578,13 @@ const VEHICLE_BRANDS = [
   "Mitsubishi"
 ];
 
-// Categorías disponibles
+// Categorías (id = valor de `category` en cada producto)
 const CATEGORIES = [
-  { id: "todos", name: "Todos los Repuestos", icon: "fa-solid fa-boxes-stacked" },
-  { id: "frenos", name: "Frenos y Discos", icon: "fa-solid fa-circle-dot" },
-  { id: "suspension", name: "Suspensión y Dirección", icon: "fa-solid fa-arrows-up-down-left-right" },
-  { id: "motor", name: "Motor y Distribución", icon: "fa-solid fa-gears" },
-  { id: "embrague", name: "Embrague y Caja", icon: "fa-solid fa-circle-notch" },
-  { id: "electrico", name: "Sistema Eléctrico", icon: "fa-solid fa-bolt" },
-  { id: "filtros", name: "Filtros y Fluidos", icon: "fa-solid fa-filter" },
-  { id: "iluminacion", name: "Iluminación y Carrocería", icon: "fa-solid fa-lightbulb" }
+  { id: "frenos",      name: "Frenos",               long: "Frenos y discos",          desc: "Pastillas, discos, zapatas y líquido de frenos.",           img: "assets/images/categorias/frenos.svg", photo: "assets/images/categorias/frenos.webp" },
+  { id: "suspension",  name: "Suspensión",           long: "Suspensión y dirección",   desc: "Amortiguadores, rótulas, terminales y trapecios.",          img: "assets/images/categorias/suspension.svg", photo: "assets/images/categorias/suspension.webp" },
+  { id: "motor",       name: "Motor",                long: "Motor y distribución",     desc: "Kits de distribución, bombas de agua, fajas y empaques.",   img: "assets/images/categorias/motor.svg", photo: "assets/images/categorias/motor.webp" },
+  { id: "embrague",    name: "Embrague",             long: "Embrague y transmisión",   desc: "Kits completos: plato, disco y collarín.",                  img: "assets/images/categorias/embrague.svg", photo: "assets/images/categorias/embrague.webp" },
+  { id: "electrico",   name: "Eléctrico",            long: "Sistema eléctrico",        desc: "Alternadores, arrancadores, bobinas y bujías.",             img: "assets/images/categorias/electrico.svg", photo: "assets/images/categorias/electrico.webp" },
+  { id: "filtros",     name: "Filtros",              long: "Filtros y fluidos",        desc: "Aceite, combustible, aire y cabina.",                       img: "assets/images/categorias/filtros.svg", photo: "assets/images/categorias/filtros.webp" },
+  { id: "iluminacion", name: "Iluminación",          long: "Iluminación y carrocería", desc: "Faros, calaveras LED y neblineros.",                        img: "assets/images/categorias/iluminacion.svg", photo: "assets/images/categorias/iluminacion.webp" }
 ];

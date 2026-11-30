@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Libro de Reclamaciones — Autopartes Perú</title>
+  <meta name="description" content="Libro de Reclamaciones virtual de Autopartes Perú. Registra tu reclamo o queja en línea; recibirás una copia en tu correo y respuesta en un plazo máximo de 15 días hábiles.">
+  <link rel="canonical" href="https://autopartes-peru.com/libro-de-reclamaciones.html">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Rubik:wght@400;500;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <header class="gnav">
+    <nav class="gnav-inner" aria-label="Principal">
+      <a class="brand" href="index.html" aria-label="Autopartes Perú, inicio">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#DC2626"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="16" cy="16" r="2.4" fill="#fff"/><path d="M14 4.67A11.5 11.5 0 0 1 27.33 14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+        <span class="brand-name"><b>AUTOPARTES</b><small>PERÚ</small></span>
+      </a>
+      <ul class="gnav-links" id="gnavLinks">
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="index.html#categorias">Categorías</a></li>
+        <li><a href="index.html#vin">Cotizar con VIN</a></li>
+        <li><a href="index.html#como-comprar">Cómo comprar</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li class="gnav-extra"><a href="libro-de-reclamaciones.html">Libro de Reclamaciones</a></li>
+        <li class="gnav-extra"><a href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener">WhatsApp +51 973 178 405</a></li>
+      </ul>
+      <div class="gnav-actions">
+        <a class="gnav-icon" href="catalogo.html#buscar" aria-label="Buscar repuestos"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></a>
+        <button class="gnav-icon" type="button" data-open-list aria-label="Tu lista de cotización">
+          <svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span class="gnav-badge" data-list-count hidden>0</span>
+        </button>
+        <a class="btn btn-wa btn-sm gnav-cta" href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Cotizar</a>
+        <button class="gnav-icon gnav-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="gnavLinks" aria-label="Abrir menú"><span class="burger"></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta"><a href="index.html">Inicio</a><span aria-hidden="true">›</span><span aria-current="page">Libro de Reclamaciones</span></nav>
+        <h1 class="display">Libro de Reclamaciones.</h1>
+        <p class="intro">Conforme al Código de Protección y Defensa del Consumidor, puedes registrar aquí tu reclamo o queja. Te enviaremos una copia a tu correo y responderemos en un plazo máximo de 15 días hábiles.</p>
+        <div class="cta-row">
+          <span class="libro-badge" aria-hidden="true">
+            <svg class="ic"><use href="#i-libro"/></svg>
+            <span class="libro-txt"><small>Libro de</small><strong>reclamaciones</strong><em>DIGITAL</em></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container libro-layout">
+      <!-- ===================== FORMULARIO ===================== -->
+      <div id="libroMain">
+        <form id="libroForm" class="form-stack" novalidate>
+          <!-- Resumen de errores enlazado (ui-ux-pro-max: Focusable Error Summary) -->
+          <div class="error-summary" id="errorSummary" role="alert" tabindex="-1" aria-labelledby="errorTitle" hidden>
+            <h2 id="errorTitle"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>Revisa estos datos</h2>
+            <ul id="errorList"></ul>
+          </div>
+          <!-- Campo trampa anti-spam (no llenar) -->
+          <div class="sr-only" aria-hidden="true">
+            <label for="web">No llenar este campo</label>
+            <input id="web" name="web" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- 1. Consumidor -->
+          <fieldset class="card">
+            <legend class="sr-only">1. Identificación del consumidor reclamante</legend>
+            <div class="card-head"><span class="num" aria-hidden="true">1</span><div><h2>Identificación del consumidor reclamante</h2><p>Datos de la persona que presenta el reclamo o queja.</p></div></div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nombres">Nombres<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="nombres" name="nombres" autocomplete="given-name" maxlength="80" required>
+                <span class="field-error">Ingresa tus nombres.</span>
+              </div>
+              <div class="field">
+                <label for="apellidos">Apellidos<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="apellidos" name="apellidos" autocomplete="family-name" maxlength="80" required>
+                <span class="field-error">Ingresa tus apellidos.</span>
+              </div>
+              <div class="field">
+                <label for="tipo_documento">Tipo de documento<span class="req" aria-hidden="true">*</span></label>
+                <select class="select" id="tipo_documento" name="tipo_documento" required>
+                  <option value="DNI">DNI</option>
+                  <option value="CE">Carné de extranjería</option>
+                  <option value="PASAPORTE">Pasaporte</option>
+                  <option value="CPP">CPP / PTP</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="numero_documento">N° de documento<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="numero_documento" name="numero_documento" inputmode="numeric" maxlength="15" autocomplete="off" required>
+                <span class="field-error" id="docError">Ingresa un número de documento válido.</span>
+              </div>
+              <div class="field">
+                <label for="celular">Celular<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="celular" name="celular" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="9XX XXX XXX" required>
+                <span class="field-error">Ingresa un número de contacto válido.</span>
+              </div>
+              <div class="field">
+                <label for="otro_telefono">Otro teléfono <span class="opt">opcional</span></label>
+                <input class="input" id="otro_telefono" name="otro_telefono" type="tel" inputmode="tel" maxlength="20">
+                <span class="field-error">Ingresa un número válido o déjalo vacío.</span>
+              </div>
+              <div class="field full">
+                <label for="email">Correo electrónico<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="emailHint">
+                <span class="field-hint" id="emailHint">Aquí recibirás la copia de tu hoja y nuestra respuesta.</span>
+                <span class="field-error">Ingresa un correo válido.</span>
+              </div>
+              <div class="field full">
+                <label for="domicilio">Domicilio<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="domicilio" name="domicilio" autocomplete="street-address" maxlength="160" placeholder="Av., calle, jirón, número, interior" required>
+                <span class="field-error">Ingresa tu domicilio.</span>
+              </div>
+              <div class="field">
+                <label for="departamento">Departamento<span class="req" aria-hidden="true">*</span></label>
+                <select class="select" id="departamento" name="departamento" required>
+                  <option value="">Selecciona</option>
+                  <option>Amazonas</option><option>Áncash</option><option>Apurímac</option><option>Arequipa</option><option>Ayacucho</option>
+                  <option>Cajamarca</option><option>Callao</option><option>Cusco</option><option>Huancavelica</option><option>Huánuco</option>
+                  <option>Ica</option><option>Junín</option><option>La Libertad</option><option>Lambayeque</option><option>Lima</option>
+                  <option>Loreto</option><option>Madre de Dios</option><option>Moquegua</option><option>Pasco</option><option>Piura</option>
+                  <option>Puno</option><option>San Martín</option><option>Tacna</option><option>Tumbes</option><option>Ucayali</option>
+                </select>
+                <span class="field-error">Selecciona el departamento.</span>
+              </div>
+              <div class="field">
+                <label for="provincia">Provincia<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="provincia" name="provincia" maxlength="60" autocomplete="address-level2" required>
+                <span class="field-error">Ingresa la provincia.</span>
+              </div>
+              <div class="field full">
+                <label for="distrito">Distrito<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="distrito" name="distrito" maxlength="60" autocomplete="address-level3" required>
+                <span class="field-error">Ingresa el distrito.</span>
+              </div>
+              <div class="full">
+                <label class="check"><input type="checkbox" id="menor_edad" name="menor_edad"> <span>Soy menor de edad <span class="muted">(se registrarán los datos de mi padre, madre o apoderado)</span></span></label>
+              </div>
+              <div class="full form-grid minor-fields" id="minorFields">
+                <div class="field">
+                  <label for="apoderado_nombre">Nombre del padre, madre o apoderado<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="apoderado_nombre" name="apoderado_nombre" maxlength="120">
+                  <span class="field-error">Ingresa el nombre del padre, madre o apoderado.</span>
+                </div>
+                <div class="field">
+                  <label for="apoderado_documento">DNI / documento del apoderado<span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="apoderado_documento" name="apoderado_documento" maxlength="15">
+                  <span class="field-error">Ingresa el documento del apoderado.</span>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 2. Bien contratado -->
+          <fieldset class="card">
+            <legend class="sr-only">2. Identificación del bien contratado</legend>
+            <div class="card-head"><span class="num" aria-hidden="true">2</span><div><h2>Identificación del bien contratado</h2><p>El producto o servicio sobre el que presentas el reclamo o queja.</p></div></div>
+            <div class="form-grid">
+              <div class="field full" id="f-tipo_bien">
+                <span class="field-label" id="lbl-tipo_bien">Tipo<span class="req" aria-hidden="true">*</span></span>
+                <div class="seg" role="radiogroup" aria-labelledby="lbl-tipo_bien">
+                  <input type="radio" id="tb-producto" name="tipo_bien" value="producto" checked><label for="tb-producto">Producto</label>
+                  <input type="radio" id="tb-servicio" name="tipo_bien" value="servicio"><label for="tb-servicio">Servicio</label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="monto">Monto reclamado (S/) <span class="opt">opcional</span></label>
+                <input class="input" id="monto" name="monto" inputmode="decimal" maxlength="12" placeholder="0.00">
+                <span class="field-error">Ingresa un monto válido, por ejemplo 150.00</span>
+              </div>
+              <div class="field">
+                <label for="comprobante">N° de boleta, factura o pedido <span class="opt">opcional</span></label>
+                <input class="input" id="comprobante" name="comprobante" maxlength="40" placeholder="B001-000123">
+              </div>
+              <div class="field full">
+                <label for="descripcion_bien">Descripción del producto o servicio<span class="req" aria-hidden="true">*</span></label>
+                <textarea class="textarea" id="descripcion_bien" name="descripcion_bien" rows="3" maxlength="600" placeholder="Ejem.: Kit de embrague Aisin para Toyota Hilux 2015, N° de parte KT-TY305" required></textarea>
+                <div class="counter" data-counter-for="descripcion_bien"></div>
+                <span class="field-error">Describe el producto o servicio.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 3. Detalle -->
+          <fieldset class="card">
+            <legend class="sr-only">3. Detalle de la reclamación y pedido del consumidor</legend>
+            <div class="card-head"><span class="num" aria-hidden="true">3</span><div><h2>Detalle de la reclamación y pedido</h2><p>Cuéntanos qué ocurrió y qué solución esperas.</p></div></div>
+            <div class="form-grid">
+              <div class="field full" id="f-tipo_reclamo">
+                <span class="field-label" id="lbl-tipo_reclamo">Tipo<span class="req" aria-hidden="true">*</span></span>
+                <div class="seg" role="radiogroup" aria-labelledby="lbl-tipo_reclamo">
+                  <input type="radio" id="tr-reclamo" name="tipo_reclamo" value="reclamo" checked><label for="tr-reclamo">Reclamo</label>
+                  <input type="radio" id="tr-queja" name="tipo_reclamo" value="queja"><label for="tr-queja">Queja</label>
+                </div>
+                <p class="field-hint" id="tipoHint"><strong>Reclamo:</strong> disconformidad relacionada a los productos o servicios.</p>
+              </div>
+              <div class="field full">
+                <label for="lugar_fecha">Lugar, fecha y hora de lo ocurrido <span class="opt">opcional</span></label>
+                <input class="input" id="lugar_fecha" name="lugar_fecha" maxlength="200" placeholder="Ejem.: Tienda de La Victoria, 15/11/2026, 10:30 a. m. — o compra por WhatsApp">
+              </div>
+              <div class="field full">
+                <label for="detalle">Detalle<span class="req" aria-hidden="true">*</span></label>
+                <textarea class="textarea" id="detalle" name="detalle" rows="6" maxlength="3000" required placeholder="Describe con el mayor detalle posible lo que ocurrió."></textarea>
+                <div class="counter" data-counter-for="detalle"></div>
+                <span class="field-error">Describe el detalle de tu reclamo o queja.</span>
+              </div>
+              <div class="field full">
+                <label for="pedido">Pedido<span class="req" aria-hidden="true">*</span></label>
+                <textarea class="textarea" id="pedido" name="pedido" rows="3" maxlength="1500" required placeholder="¿Qué solución solicitas? Ejem.: cambio del producto, devolución del dinero…"></textarea>
+                <div class="counter" data-counter-for="pedido"></div>
+                <span class="field-error">Indica qué solución solicitas.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- 4. Proveedor -->
+          <section class="card card-alt" aria-labelledby="prov-title">
+            <div class="card-head"><span class="num" aria-hidden="true">4</span><div><h2 id="prov-title">Observaciones y acciones adoptadas por el proveedor</h2><p>Esta sección la completa Autopartes Perú al responder tu reclamo o queja.</p></div></div>
+            <p class="small muted">Recibirás nuestra respuesta en el correo que indicaste, en un plazo no mayor a quince (15) días hábiles improrrogables.</p>
+          </section>
+
+          <div class="notice notice-info">
+            <svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>
+            <p>Tus datos personales serán tratados únicamente para registrar y atender tu reclamo o queja, conforme a la Ley N.° 29733, Ley de Protección de Datos Personales. Más información en nuestra <a class="link" href="legal.html#privacidad">Política de privacidad</a>.</p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary btn-lg" type="submit" id="libroSubmit">Enviar reclamo / queja</button>
+            <p class="form-status" id="libroStatus" role="alert"></p>
+          </div>
+        </form>
+      </div>
+
+      <!-- ===================== LATERAL ===================== -->
+      <aside class="libro-aside" aria-label="Información de la hoja de reclamación">
+        <div class="card">
+          <h2>Hoja de reclamación virtual</h2>
+          <dl class="kv" style="margin-top:16px">
+            <div><dt>Proveedor</dt><dd>AUTOPARTES IMPORT S.A.C.</dd></div>
+            <div><dt>RUC</dt><dd>20000000009</dd></div>
+            <div><dt>Domicilio</dt><dd>Calle Marsella 255, San Juan de Lurigancho, Lima</dd></div>
+          </dl>
+          <dl class="kv sheet-meta">
+            <div><dt>Hoja N°</dt><dd id="hojaNum">Se asigna al enviar</dd></div>
+            <div><dt>Fecha</dt><dd id="hojaFecha">—</dd></div>
+          </dl>
+        </div>
+        <div class="card card-alt">
+          <h2>¿Reclamo o queja?</h2>
+          <div class="defs" style="margin-top:12px">
+            <p><strong>Reclamo:</strong> disconformidad relacionada a los productos o servicios.</p>
+            <p><strong>Queja:</strong> disconformidad no relacionada a los productos o servicios; o, malestar o descontento respecto a la atención al público.</p>
+          </div>
+        </div>
+        <div class="legal-notes">
+          <p>La formulación del reclamo no impide acudir a otras vías de solución de controversias ni es requisito previo para interponer una denuncia ante el INDECOPI.</p>
+          <p>El proveedor deberá dar respuesta al reclamo o queja en un plazo no mayor a quince (15) días hábiles improrrogables.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Autopartes Perú, inicio">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#DC2626"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="16" cy="16" r="2.4" fill="#fff"/><path d="M14 4.67A11.5 11.5 0 0 1 27.33 14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+            <span class="brand-name"><b>AUTOPARTES</b><small>PERÚ</small></span>
+          </a>
+          <p>Repuestos originales y alternativos certificados para tu vehículo. Cotización por WhatsApp y envíos a todo el Perú.</p>
+          <a class="footer-libro" href="libro-de-reclamaciones.html" aria-label="Libro de Reclamaciones digital">
+            <svg class="ic" aria-hidden="true"><use href="#i-libro"/></svg>
+            <span class="libro-txt"><small>Libro de</small><strong>reclamaciones</strong><em>DIGITAL</em></span>
+          </a>
+        </div>
+        <div class="footer-grid">
+          <div>
+            <h2>Catálogo</h2>
+            <ul>
+              <li><a href="catalogo.html?cat=frenos">Frenos</a></li>
+              <li><a href="catalogo.html?cat=suspension">Suspensión</a></li>
+              <li><a href="catalogo.html?cat=motor">Motor</a></li>
+              <li><a href="catalogo.html?cat=embrague">Embrague</a></li>
+              <li><a href="catalogo.html?cat=electrico">Eléctrico</a></li>
+              <li><a href="catalogo.html?cat=filtros">Filtros</a></li>
+              <li><a href="catalogo.html?cat=iluminacion">Iluminación</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Ayuda</h2>
+            <ul>
+              <li><a href="index.html#como-comprar">Cómo comprar</a></li>
+              <li><a href="index.html#vin">Cotizar con VIN</a></li>
+              <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+              <li><a href="legal.html#cambios">Política de devoluciones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="legal.html#terminos">Términos y condiciones</a></li>
+              <li><a href="legal.html#privacidad">Política de privacidad</a></li>
+              <li><a href="libro-de-reclamaciones.html">Libro de Reclamaciones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Contacto</h2>
+            <ul class="footer-contact">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener">+51 973 178 405</a></li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:ventas@autopartes-peru.com">ventas@autopartes-peru.com</a></li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Calle Marsella 255, San Juan de Lurigancho, Lima</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Lun – Vie: 8:00 a. m. – 6:30 p. m.<br>Sáb: 8:00 a. m. – 4:00 p. m.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Autopartes Perú. Todos los derechos reservados.</p>
+        <p>AUTOPARTES IMPORT S.A.C. · RUC 20000000009</p>
+      </div>
+      <p class="footer-note">Precios y disponibilidad se confirman al cotizar por WhatsApp. Las imágenes son referenciales.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/reclamo.js"></script>
+</body>
+</html>

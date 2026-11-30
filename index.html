@@ -1,823 +1,489 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  
-  <!-- SEO y Metadatos -->
-  <title>Autopartes Perú | Tienda Virtual & Catálogo de Repuestos Automotrices</title>
-  <meta name="description" content="Tienda virtual y catálogo de autopartes y repuestos para autos y camionetas en Perú. Cotización directa e inmediata por WhatsApp (+51 973 060 599). Envíos a Lima y provincias." />
-  <meta name="keywords" content="autopartes peru, repuestos lima, repuestos toyota, repuestos nissan, amortiguadores kyb, frenos brembo, embrague aisin, repuestos la victoria" />
-  <meta name="robots" content="index, follow" />
-  
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Autopartes Perú — Repuestos exactos para tu auto. Cotiza por WhatsApp</title>
+  <meta name="description" content="Repuestos originales y alternativos certificados para Toyota, Nissan, Hyundai, Kia, Chevrolet y más. Verificamos compatibilidad con tu VIN y cotizamos por WhatsApp. Envíos a todo el Perú.">
+  <link rel="canonical" href="https://autopartes-peru.com/">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
-  <!-- Google Fonts: Plus Jakarta Sans, Montserrat & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Autopartes Perú">
+  <meta property="og:title" content="Autopartes Perú — Repuestos exactos. A la primera.">
+  <meta property="og:description" content="Repuestos originales y alternativos certificados. Cotiza por WhatsApp y recibe en todo el Perú.">
+  <meta property="og:url" content="https://autopartes-peru.com/">
+  <meta property="og:image" content="https://autopartes-peru.com/assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Font Awesome 6 (CDN) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Rubik:wght@400;500;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
 
-  <!-- Estilos CSS Premium -->
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoPartsStore",
+    "name": "Autopartes Perú",
+    "url": "https://autopartes-peru.com/",
+    "logo": "https://autopartes-peru.com/assets/images/logo.svg",
+    "image": "https://autopartes-peru.com/assets/images/og-image.jpg",
+    "telephone": "+51973178405",
+    "email": "ventas@autopartes-peru.com",
+    "priceRange": "Cotización por WhatsApp",
+    "areaServed": "PE",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle Marsella 255",
+      "addressLocality": "San Juan de Lurigancho",
+      "addressRegion": "Lima",
+      "addressCountry": "PE"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "16:00" }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Saltar al contenido</a>
 
-  <!-- ======================================================================
-       1. TOP BAR (INFORMACIÓN RÁPIDA Y AVISOS)
-       ====================================================================== -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-bar-left">
-        <span class="flag-badge">
-          🇵🇪 Importación directa & envíos a todo el Perú (Lima y Provincias vía Shalom, Marvisur, Olva)
-        </span>
-      </div>
-      <div class="top-bar-right">
-        <div class="top-bar-item">
-          <i class="fa-solid fa-clock"></i>
-          <!-- DATOS FICTICIOS EDITABLES -->
-          <span>Lun - Sáb: 8:00 AM - 7:00 PM</span>
-        </div>
-        <div class="top-bar-item">
-          <i class="fa-brands fa-whatsapp"></i>
-          <a href="https://wa.me/51973060599?text=Hola%20Autopartes%20Per%C3%BA,%20deseo%20consultar%20por%20un%20repuesto." target="_blank" rel="noopener noreferrer">
-            WhatsApp: <strong>+51 973 060 599</strong>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ======================================================================
-       2. HEADER PRINCIPAL Y NAVEGACIÓN
-       ====================================================================== -->
-  <header class="main-header" id="mainHeader">
-    <div class="container header-inner">
-      
-      <!-- Logotipo Vectorial -->
-      <a href="index.html" class="logo-wrapper" title="Autopartes Perú - Inicio">
-        <img src="assets/images/logo.svg" alt="Autopartes Perú - Tienda Virtual de Repuestos" class="site-logo" />
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <header class="gnav">
+    <nav class="gnav-inner" aria-label="Principal">
+      <a class="brand" href="index.html" aria-label="Autopartes Perú, inicio">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#DC2626"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="16" cy="16" r="2.4" fill="#fff"/><path d="M14 4.67A11.5 11.5 0 0 1 27.33 14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+        <span class="brand-name"><b>AUTOPARTES</b><small>PERÚ</small></span>
       </a>
-
-      <!-- Barra de Búsqueda Rápida de Cabecera -->
-      <div class="header-search">
-        <div class="search-input-wrapper">
-          <i class="fa-solid fa-magnifying-glass"></i>
-          <input type="text" id="headerSearchInput" placeholder="Buscar por N° de parte (ejem: 21121), repuesto o auto..." autocomplete="off" />
-          <button class="btn-search-clear" id="clearHeaderSearch" title="Borrar búsqueda">
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- Menú de Navegación -->
-      <nav class="nav-menu" id="navMenu">
-        <a href="#inicio" class="nav-link active">Inicio</a>
-        <a href="#catalogo" class="nav-link">Catálogo</a>
-        <a href="#categorias" class="nav-link">Categorías</a>
-        <a href="#marcas" class="nav-link">Marcas</a>
-        <a href="#cotizar-vin" class="nav-link">Cotizar con VIN</a>
-        <a href="#como-comprar" class="nav-link">Cómo Cotizar</a>
-        <a href="#contacto" class="nav-link">Contacto</a>
-      </nav>
-
-      <!-- Botones de Acción en Cabecera -->
-      <div class="header-actions">
-        <!-- Carrito / Lista de Cotización Múltiple -->
-        <button class="btn-quote-cart" id="btnOpenQuoteCart" title="Ver lista de repuestos para cotizar">
-          <i class="fa-solid fa-list-check"></i>
-          <span class="cart-label">Cotizar</span>
-          <span class="cart-count" id="quoteCartCount">0</span>
+      <ul class="gnav-links" id="gnavLinks">
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="index.html#categorias">Categorías</a></li>
+        <li><a href="index.html#vin">Cotizar con VIN</a></li>
+        <li><a href="index.html#como-comprar">Cómo comprar</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li class="gnav-extra"><a href="libro-de-reclamaciones.html">Libro de Reclamaciones</a></li>
+        <li class="gnav-extra"><a href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener">WhatsApp +51 973 178 405</a></li>
+      </ul>
+      <div class="gnav-actions">
+        <a class="gnav-icon" href="catalogo.html#buscar" aria-label="Buscar repuestos"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></a>
+        <button class="gnav-icon" type="button" data-open-list aria-label="Tu lista de cotización">
+          <svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span class="gnav-badge" data-list-count hidden>0</span>
         </button>
-
-        <!-- CTA Directo WhatsApp (Mensaje simple como solicitó el usuario) -->
-        <a href="https://wa.me/51973060599?text=Hola%20Autopartes%20Per%C3%BA,%20deseo%20consultar%20por%20un%20repuesto." 
-           target="_blank" rel="noopener noreferrer" class="btn-header-wa">
-          <i class="fa-brands fa-whatsapp"></i>
-          <span>Cotizar Ahora</span>
-        </a>
-
-        <!-- Botón Móvil -->
-        <button class="btn-mobile-toggle" id="btnMobileToggle" aria-label="Abrir menú de navegación">
-          <i class="fa-solid fa-bars"></i>
-        </button>
+        <a class="btn btn-wa btn-sm gnav-cta" href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Cotizar</a>
+        <button class="gnav-icon gnav-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="gnavLinks" aria-label="Abrir menú"><span class="burger"></span></button>
       </div>
-
-    </div>
+    </nav>
   </header>
 
-  <!-- ======================================================================
-       3. HERO SECTION (BANNER PRINCIPAL + BUSCADOR DE VEHÍCULO)
-       ====================================================================== -->
-  <section class="hero-section" id="inicio">
-    <div class="container hero-grid">
-      
-      <!-- Columna Izquierda: Mensaje de Impacto -->
-      <div class="hero-content">
-        <div class="hero-badge-pill">
-          <span class="badge-dot"></span>
-          <span>Distribuidor Autorizado Perú • Stock Garantizado</span>
-        </div>
-
-        <h1 class="hero-title">
-          <span class="gradient-text">Especialistas en Repuestos</span><br />
-          <span class="accent-text">para tu Vehículo</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          Catálogo virtual de autopartes originales y de reemplazo certificado para todas las marcas. 
-          Asesoría técnica inmediata por WhatsApp sin intermediarios ni demoras.
-        </p>
-
-        <div class="hero-actions">
-          <!-- Botón de WhatsApp con mensaje simple -->
-          <a href="https://wa.me/51973060599?text=Hola%20Autopartes%20Per%C3%BA,%20deseo%20consultar%20por%20un%20repuesto." 
-             target="_blank" rel="noopener noreferrer" class="btn-primary-wa">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>Cotizar por WhatsApp</span>
-          </a>
-          <a href="#catalogo" class="btn-outline-catalog">
-            <i class="fa-solid fa-boxes-stacked"></i>
-            <span>Ver Catálogo</span>
-          </a>
-        </div>
-
-        <!-- Estadísticas de Confianza -->
-        <div class="hero-stats">
-          <div class="stat-item">
-            <h3>+10,000<span>+</span></h3>
-            <p>N° de partes en stock</p>
-          </div>
-          <div class="stat-item">
-            <h3>100%<span>✓</span></h3>
-            <p>Repuestos Garantizados</p>
-          </div>
-          <div class="stat-item">
-            <h3>24 - 48h<span>⏱</span></h3>
-            <p>Envíos a Provincias</p>
-          </div>
-        </div>
+  <main id="main">
+    <!-- ===================== HERO (pantalla completa, parallax) ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-layer" data-parallax="0.14" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/images/hero/portada-movil.webp">
+          <img class="hero-bg" src="assets/images/hero/portada-1400.webp" srcset="assets/images/hero/portada-1400.webp 1400w, assets/images/hero/portada-2400.webp 2400w" sizes="100vw" alt="" fetchpriority="high">
+        </picture>
       </div>
-
-      <!-- Columna Derecha: Tarjeta de Búsqueda Rápida de Repuestos -->
-      <div class="hero-finder-card">
-        <div class="finder-header">
-          <div class="finder-header-icon">
-            <i class="fa-solid fa-sliders"></i>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content on-dark">
+          <p class="eyebrow">Autopartes · Lima, Perú</p>
+          <h1 class="display" id="hero-title">Repuestos exactos.<br><span class="accent">A la primera.</span></h1>
+          <p class="intro">Originales y alternativos certificados para Toyota, Nissan, Hyundai, Kia y más. Cotiza por WhatsApp y recíbelo en todo el Perú.</p>
+          <div class="cta-row">
+            <a class="btn btn-wa btn-lg" href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener">
+              <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Cotizar por WhatsApp
+            </a>
+            <a class="btn btn-outline btn-lg" href="catalogo.html">Ver catálogo<svg class="ic ic-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
-          <div>
-            <h3>Buscador Rápido de Repuestos</h3>
-            <p>Filtra por marca, categoría o tu número de pieza</p>
-          </div>
-        </div>
-
-        <form class="finder-form" id="heroFinderForm">
-          <div class="form-group">
-            <label for="finderBrand"><i class="fa-solid fa-car"></i> Marca de tu Vehículo:</label>
-            <select id="finderBrand" class="form-control">
-              <option value="Todos">Todas las marcas (Toyota, Nissan, Hyundai...)</option>
-              <option value="Toyota">Toyota (Hilux, Yaris, Corolla, Prado, RAV4)</option>
-              <option value="Nissan">Nissan (Navara, Frontier, Versa, Sentra, Tiida)</option>
-              <option value="Hyundai">Hyundai (Tucson, Accent, Grand i10, Elantra, Creta)</option>
-              <option value="Kia">Kia (Sportage, Rio, Picanto, Cerato, Seltos)</option>
-              <option value="Chevrolet">Chevrolet (Sail, Aveo, Spark, D-Max, Tracker)</option>
-              <option value="Suzuki">Suzuki (Grand Vitara, Swift, Ertiga, Alto)</option>
-              <option value="Mitsubishi">Mitsubishi (L200, Montero, Outlander, ASX)</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="finderCategory"><i class="fa-solid fa-list"></i> Categoría del Repuesto:</label>
-            <select id="finderCategory" class="form-control">
-              <option value="todos">Todas las categorías</option>
-              <option value="frenos">Sistema de Frenos (Pastillas, Discos)</option>
-              <option value="suspension">Suspensión y Dirección (Amortiguadores, Rótulas)</option>
-              <option value="motor">Motor y Distribución (Fajas, Bombas, Empaques)</option>
-              <option value="embrague">Embrague y Caja (Kits, Platos, Discos)</option>
-              <option value="electrico">Sistema Eléctrico (Alternadores, Bujías, Bobinas)</option>
-              <option value="filtros">Filtros y Fluidos (Aceite, Petróleo, Aire)</option>
-              <option value="iluminacion">Carrocería e Iluminación (Faros, Neblineros)</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="finderQuery"><i class="fa-solid fa-barcode"></i> N° de Parte o Nombre (Opcional):</label>
-            <input type="text" id="finderQuery" class="form-control" placeholder="Ejem: 21121, KYB-333, pastilla..." />
-          </div>
-
-          <button type="submit" class="btn-finder-submit">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <span>Filtrar Repuestos en Catálogo</span>
-          </button>
-        </form>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       4. BARRA DE BENEFICIOS Y CONFIANZA
-       ====================================================================== -->
-  <section class="trust-strip">
-    <div class="container trust-grid">
-      <div class="trust-item">
-        <div class="trust-icon"><i class="fa-solid fa-truck-fast"></i></div>
-        <div class="trust-text">
-          <h4>Envíos a Todo el Perú</h4>
-          <p>Despachos diarios vía Shalom, Marvisur y agencias a nivel nacional.</p>
-        </div>
-      </div>
-
-      <div class="trust-item">
-        <div class="trust-icon"><i class="fa-solid fa-id-card-clip"></i></div>
-        <div class="trust-text">
-          <h4>Asesoría con tu VIN / Chasis</h4>
-          <p>Verificamos en catálogo OEM para asegurarte 100% compatibilidad.</p>
-        </div>
-      </div>
-
-      <div class="trust-item">
-        <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
-        <div class="trust-text">
-          <h4>Repuestos Garantizados</h4>
-          <p>Marcas líderes originales y alternativas japonesas, coreanas y europeas.</p>
-        </div>
-      </div>
-
-      <div class="trust-item">
-        <div class="trust-icon"><i class="fa-brands fa-whatsapp"></i></div>
-        <div class="trust-text">
-          <h4>Cotización Directa</h4>
-          <p>Sin pasarelas complicadas: consulta y cotiza al WhatsApp en 1 clic.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       5. CATEGORÍAS PRINCIPALES DE REPUESTOS
-       ====================================================================== -->
-  <section class="categories-section" id="categorias">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Líneas de Producto</span>
-        <h2 class="section-title">Explora por Categoría de Repuestos</h2>
-        <p class="section-desc">Selecciona la línea de autopartes que requieres para filtrar al instante nuestro catálogo disponible.</p>
-      </div>
-
-      <div class="categories-grid">
-        <!-- Tarjeta 1: Frenos -->
-        <div class="category-card" data-category="frenos">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-circle-dot"></i>
-          </div>
-          <h3 class="category-title">Frenos y Discos</h3>
-          <p class="category-subtitle">Pastillas cerámicas, discos ventilados, zapatas, tambores y líquido de frenos.</p>
-        </div>
-
-        <!-- Tarjeta 2: Suspensión -->
-        <div class="category-card" data-category="suspension">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-arrows-up-down-left-right"></i>
-          </div>
-          <h3 class="category-title">Suspensión y Dirección</h3>
-          <p class="category-subtitle">Amortiguadores a gas, rótulas, terminales, trapecios y bieletas estabilizadoras.</p>
-        </div>
-
-        <!-- Tarjeta 3: Motor -->
-        <div class="category-card" data-category="motor">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-gears"></i>
-          </div>
-          <h3 class="category-title">Motor y Distribución</h3>
-          <p class="category-subtitle">Kits de distribución, bombas de agua, fajas serpentinas y empaquetaduras MLS.</p>
-        </div>
-
-        <!-- Tarjeta 4: Embrague -->
-        <div class="category-card" data-category="embrague">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-circle-notch"></i>
-          </div>
-          <h3 class="category-title">Embrague y Caja</h3>
-          <p class="category-subtitle">Kits completos de embrague (plato, disco, collarín), bombas de embrague y palieres.</p>
-        </div>
-
-        <!-- Tarjeta 5: Eléctrico -->
-        <div class="category-card" data-category="electrico">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-bolt"></i>
-          </div>
-          <h3 class="category-title">Sistema Eléctrico</h3>
-          <p class="category-subtitle">Alternadores, arrancadores, bobinas de encendido individual y bujías de iridio.</p>
-        </div>
-
-        <!-- Tarjeta 6: Filtros -->
-        <div class="category-card" data-category="filtros">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-filter"></i>
-          </div>
-          <h3 class="category-title">Filtros y Fluidos</h3>
-          <p class="category-subtitle">Filtros de aceite, trampas de diésel, filtros de aire de alto flujo y cabina A/C.</p>
-        </div>
-
-        <!-- Tarjeta 7: Iluminación -->
-        <div class="category-card" data-category="iluminacion">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-lightbulb"></i>
-          </div>
-          <h3 class="category-title">Iluminación y Carrocería</h3>
-          <p class="category-subtitle">Faros principales, calaveras posteriores LED, neblineros y espejos retrovisores.</p>
-        </div>
-
-        <!-- Tarjeta 8: Todos -->
-        <div class="category-card" data-category="todos">
-          <div class="category-icon-box">
-            <i class="fa-solid fa-boxes-stacked"></i>
-          </div>
-          <h3 class="category-title">Catálogo Completo</h3>
-          <p class="category-subtitle">Revisa todos los repuestos y autopartes disponibles para cotizar de inmediato.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       6. CATÁLOGO INTERACTIVO DE PRODUCTOS (SIN PRECIOS - COTIZACIÓN WHATSAPP)
-       ====================================================================== -->
-  <section class="catalog-section" id="catalogo">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Catálogo en Vivo</span>
-        <h2 class="section-title">Repuestos y Piezas Disponibles</h2>
-        <p class="section-desc">
-          Encuentra la pieza exacta por número de parte o modelo de vehículo. Presiona el botón de WhatsApp en cualquier producto para cotizar al instante.
-        </p>
-      </div>
-
-      <!-- Barra de Filtros y Herramientas del Catálogo -->
-      <div class="catalog-toolbar">
-        <div class="toolbar-row">
-          
-          <!-- Búsqueda en catálogo -->
-          <div class="toolbar-search">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <input type="text" id="catalogSearchInput" placeholder="Buscar por N° de parte (ejem: 21121), repuesto o auto..." />
-          </div>
-
-          <!-- Filtro rápido por Marca de Auto -->
-          <div class="toolbar-brand-filter">
-            <span>Vehículo:</span>
-            <button class="brand-pill active" data-brand="Todos">Todos</button>
-            <button class="brand-pill" data-brand="Toyota">Toyota</button>
-            <button class="brand-pill" data-brand="Nissan">Nissan</button>
-            <button class="brand-pill" data-brand="Hyundai">Hyundai</button>
-            <button class="brand-pill" data-brand="Kia">Kia</button>
-            <button class="brand-pill" data-brand="Chevrolet">Chevrolet</button>
-            <button class="brand-pill" data-brand="Suzuki">Suzuki</button>
-            <button class="brand-pill" data-brand="Mitsubishi">Mitsubishi</button>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Pestañas de Categorías -->
-      <div class="category-tabs" id="categoryTabs">
-        <!-- Inyectado por products.js y main.js -->
-      </div>
-
-      <!-- Barra de Resultados y Filtro Activo -->
-      <div class="results-info-bar">
-        <div id="resultsCount">Cargando repuestos...</div>
-        <div id="activeFilterInfo"></div>
-      </div>
-
-      <!-- Grilla de Tarjetas de Productos -->
-      <div class="products-grid" id="productsGrid">
-        <!-- Renderizado dinámicamente con JavaScript -->
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       7. SECCIÓN ESPECIAL: COTIZA CON TU VIN / CHASIS
-       ====================================================================== -->
-  <section class="vin-quote-section" id="cotizar-vin">
-    <div class="container vin-container">
-      
-      <!-- Información VIN -->
-      <div class="vin-info">
-        <span class="hero-badge-pill" style="margin-bottom: 1.25rem;">
-          <span class="badge-dot"></span>
-          <span>Precisión 100% Garantizada</span>
-        </span>
-        <h2>¿No estás seguro de la pieza? <span>Cotiza con tu VIN / Chasis</span></h2>
-        <p>
-          El número de chasis (VIN de 17 caracteres) identifica exactamente el año, motorización y especificaciones de fábrica de tu auto. Con este dato, nuestro equipo técnico te asegura el repuesto exacto sin errores de compatibilidad.
-        </p>
-
-        <ul class="vin-checklist">
-          <li><i class="fa-solid fa-circle-check"></i> Consulta sin costo y sin compromiso de compra.</li>
-          <li><i class="fa-solid fa-circle-check"></i> Respuesta técnica en minutos por WhatsApp.</li>
-          <li><i class="fa-solid fa-circle-check"></i> Verificación con despiece oficial del fabricante.</li>
-        </ul>
-
-        <div class="tarjeta-propiedad-box">
-          <i class="fa-solid fa-id-card"></i>
-          <div>
-            <strong>¿Dónde lo encuentro en Perú?</strong>
-            <p>En tu <em>Tarjeta de Identificación Vehicular</em> (SUNARP), campo <strong>D.3 / N° DE SERIE O CHASIS</strong>.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Formulario interactivo que genera WhatsApp -->
-      <div class="vin-form-card">
-        <form id="vinQuoteForm">
-          <div class="vin-form-grid">
-            <div class="form-group">
-              <label for="vinBrand"><i class="fa-solid fa-car"></i> Marca:</label>
-              <input type="text" id="vinBrand" class="form-control" placeholder="Ejem: Toyota" required />
-            </div>
-
-            <div class="form-group">
-              <label for="vinModel"><i class="fa-solid fa-gauge"></i> Modelo:</label>
-              <input type="text" id="vinModel" class="form-control" placeholder="Ejem: Hilux" required />
-            </div>
-
-            <div class="form-group">
-              <label for="vinYear"><i class="fa-solid fa-calendar"></i> Año:</label>
-              <input type="text" id="vinYear" class="form-control" placeholder="Ejem: 2018" required />
-            </div>
-
-            <div class="form-group">
-              <label for="vinCity"><i class="fa-solid fa-location-dot"></i> Ciudad / Destino:</label>
-              <input type="text" id="vinCity" class="form-control" placeholder="Ejem: Lima, Arequipa, Trujillo..." required />
-            </div>
-
-            <div class="form-group vin-form-full">
-              <label for="vinCode"><i class="fa-solid fa-fingerprint"></i> N° de VIN / Chasis (17 dígitos):</label>
-              <input type="text" id="vinCode" class="form-control" placeholder="Ejem: 8AJBA3CD7J0123456" maxlength="17" required />
-            </div>
-
-            <div class="form-group vin-form-full">
-              <label for="vinParts"><i class="fa-solid fa-wrench"></i> Repuestos que necesitas cotizar:</label>
-              <textarea id="vinParts" class="form-control" rows="3" placeholder="Ejem: Pastillas delanteras, amortiguadores y kit de embrague..." required></textarea>
-            </div>
-          </div>
-
-          <button type="submit" class="btn-vin-wa">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>Consultar por WhatsApp</span>
-          </button>
-        </form>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       8. MARCAS QUE COMERCIALIZAMOS
-       ====================================================================== -->
-  <section class="brands-section" id="marcas">
-    <div class="container">
-      <div class="section-header" style="margin-bottom: 2rem;">
-        <span class="section-tag">Marcas & Fabricantes</span>
-        <h2 class="section-title">Trabajamos con las Mejores Marcas del Mercado</h2>
-        <p class="section-desc">Repuestos para las marcas vehiculares más vendidas del Perú y componentes de fabricantes mundiales certificados.</p>
-      </div>
-
-      <div class="brands-grid">
-        <span class="brand-badge-item">TOYOTA</span>
-        <span class="brand-badge-item">NISSAN</span>
-        <span class="brand-badge-item">HYUNDAI</span>
-        <span class="brand-badge-item">KIA</span>
-        <span class="brand-badge-item">CHEVROLET</span>
-        <span class="brand-badge-item">SUZUKI</span>
-        <span class="brand-badge-item">MITSUBISHI</span>
-        <span class="brand-badge-item">HONDA</span>
-        <span class="brand-badge-item">KYB JAPÓN</span>
-        <span class="brand-badge-item">AISIN OEM</span>
-        <span class="brand-badge-item">DENSO</span>
-        <span class="brand-badge-item">BREMBO</span>
-        <span class="brand-badge-item">VALEO</span>
-        <span class="brand-badge-item">MANN FILTER</span>
-        <span class="brand-badge-item">555 SANKEI</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       9. CÓMO COTIZAR / CÓMO COMPRAR (PASOS CLAROS)
-       ====================================================================== -->
-  <section class="steps-section" id="como-comprar">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Proceso Fácil</span>
-        <h2 class="section-title">¿Cómo Cotizar y Recibir tus Repuestos?</h2>
-        <p class="section-desc">Comprar autopartes en Perú nunca fue tan sencillo y seguro.</p>
-      </div>
-
-      <div class="steps-grid">
-        <!-- Paso 1 -->
-        <div class="step-card">
-          <div class="step-number">1</div>
-          <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
-          <h4>Busca tu Pieza</h4>
-          <p>Explora nuestro catálogo por número de parte (SKU), modelo de auto o categoría.</p>
-        </div>
-
-        <!-- Paso 2 -->
-        <div class="step-card">
-          <div class="step-number">2</div>
-          <div class="step-icon"><i class="fa-brands fa-whatsapp"></i></div>
-          <h4>Escríbenos a WhatsApp</h4>
-          <p>Presiona "Cotizar por WhatsApp". Se enviará automáticamente tu consulta de repuesto.</p>
-        </div>
-
-        <!-- Paso 3 -->
-        <div class="step-card">
-          <div class="step-number">3</div>
-          <div class="step-icon"><i class="fa-solid fa-calculator"></i></div>
-          <h4>Confirmación Inmediata</h4>
-          <p>Un asesor técnico te confirmará precio, stock físico y tiempo estimado de despacho.</p>
-        </div>
-
-        <!-- Paso 4 -->
-        <div class="step-card">
-          <div class="step-number">4</div>
-          <div class="step-icon"><i class="fa-solid fa-box-open"></i></div>
-          <h4>Despacho a tu Destino</h4>
-          <p>Envío a tu taller/domicilio en Lima o por agencia (Shalom/Marvisur) a todo el Perú.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       10. PREGUNTAS FRECUENTES (FAQS)
-       ====================================================================== -->
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Dudas Comunes</span>
-        <h2 class="section-title">Preguntas Frecuentes</h2>
-        <p class="section-desc">Resolvemos las principales consultas sobre stock, envíos y compras.</p>
-      </div>
-
-      <div class="faq-container">
-        <!-- FAQ 1 -->
-        <div class="faq-item active">
-          <button class="faq-question">
-            <span>¿Por qué la página no muestra precios fijos?</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-          <div class="faq-answer">
-            <p>
-              El rubro automotriz en Perú maneja variaciones según disponibilidad de marcas (originales vs. alternativas certificadas) y costos de importación. Cotizar directamente por WhatsApp nos permite brindarte el precio más competitivo del día y asesorarte sobre cuál marca le conviene más a tu presupuesto y necesidad mecánica.
-            </p>
-          </div>
-        </div>
-
-        <!-- FAQ 2 -->
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>¿Cómo sé si el repuesto le hace exactamente a mi carro?</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-          <div class="faq-answer">
-            <p>
-              Solo necesitas enviarnos una foto de tu Tarjeta de Propiedad o escribirnos tu número de chasis (VIN de 17 caracteres). Nosotros verificamos en los catálogos técnicos oficiales de cada marca para entregarte la pieza exacta.
-            </p>
-          </div>
-        </div>
-
-        <!-- FAQ 3 -->
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>¿Hacen envíos a provincias de todo el Perú?</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-          <div class="faq-answer">
-            <p>
-              Sí, realizamos despachos diarios a todas las ciudades y departamentos del Perú a través de agencias de carga reconocidas como Shalom, Marvisur, Olva Courier, Flores Hermanos y la agencia de tu preferencia con guía de remisión y seguimiento.
-            </p>
-          </div>
-        </div>
-
-        <!-- FAQ 4 -->
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>¿Los repuestos cuentan con garantía?</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-          <div class="faq-answer">
-            <p>
-              Todos nuestros repuestos son completamente nuevos y sellados de fábrica. Cuentan con garantía contra cualquier defecto de fabricación, respaldada por las marcas importadoras oficiales.
-            </p>
-          </div>
-        </div>
-
-        <!-- FAQ 5 -->
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>¿Qué medios de pago aceptan al cerrar la cotización?</span>
-            <i class="fa-solid fa-chevron-down"></i>
-          </button>
-          <div class="faq-answer">
-            <p>
-              Aceptamos transferencias bancarias a cuentas corrientes empresariales (BCP, BBVA, Interbank, Scotiabank), transferencias interbancarias (CCI), Yape y Plin para compras rápidas. Nunca solicitamos transferencias a cuentas de personas desconocidas.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       11. PIE DE PÁGINA (FOOTER CON DATOS FICTICIOS EDITABLES)
-       ====================================================================== -->
-  <footer class="site-footer" id="contacto">
-    <div class="container">
-      <div class="footer-grid">
-        
-        <!-- Columna 1: Identidad -->
-        <div class="footer-col footer-brand">
-          <img src="assets/images/logo.svg" alt="Autopartes Perú" class="site-logo" style="height: 48px;" />
-          <p>
-            Líderes en importación y venta de autopartes y repuestos automotrices multimarca para autos particulares, camionetas, flotas y transporte en Lima y todo el territorio peruano.
+          <form class="hero-search" id="heroSearch" role="search" action="catalogo.html">
+            <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+            <label class="sr-only" for="heroQ">Buscar repuesto</label>
+            <input id="heroQ" name="q" type="search" placeholder="N° de parte, repuesto o modelo" autocomplete="off" enterkeyhint="search">
+            <button type="submit" aria-label="Buscar"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </form>
+          <p class="hero-hints">Prueba:
+            <a href="catalogo.html?q=21121">21121</a>
+            <a href="catalogo.html?q=amortiguador%20yaris">amortiguador yaris</a>
+            <a href="catalogo.html?q=embrague%20hilux">embrague hilux</a>
           </p>
-          <div class="top-bar-item">
-            <i class="fa-solid fa-shield-check"></i>
-            <!-- DATOS FICTICIOS EDITABLES -->
-            <span>RUC: 20601234567 <span class="ficticio-badge">Dato Ficticio</span></span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#categorias" aria-label="Ir a categorías"><span></span>SCROLL</a>
+    </section>
+
+    <!-- ===================== PROPUESTA DE VALOR ===================== -->
+    <section class="value-strip" aria-label="Por qué elegirnos">
+      <div class="container">
+        <div class="value-grid stagger">
+          <div class="value-item">
+            <span class="value-icon"><svg class="ic" aria-hidden="true"><use href="#i-box"/></svg></span>
+            <div><p class="value-num" data-count="10000" data-prefix="+">+10,000</p><p>códigos de repuestos en almacén.</p></div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>
+            <div><p class="value-num">24–48 h</p><p>envíos a provincias por Shalom, Marvisur y Olva.</p></div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <div><p class="value-num" data-count="100" data-suffix="%">100%</p><p>repuestos nuevos, sellados y con garantía.</p></div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span>
+            <div><p class="value-num">VIN</p><p>verificación de compatibilidad sin costo.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CATEGORÍAS ===================== -->
+    <section class="section" id="categorias" aria-labelledby="cat-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Categorías</p>
+          <h2 class="h2" id="cat-title">Todo lo que tu auto necesita.</h2>
+          <p class="intro">Repuestos organizados como los buscas: por sistema, por marca y por número de parte.</p>
+        </div>
+
+        <div class="bento stagger">
+          <a class="tile tile-xl" href="catalogo.html?cat=frenos">
+            <img src="assets/images/categorias/frenos.webp" alt="" loading="lazy">
+            <span class="tile-tag">01</span>
+            <h3>Frenos</h3>
+            <p>Pastillas cerámicas, discos ventilados, zapatas y líquido de frenos.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile tile-tall" href="catalogo.html?cat=suspension">
+            <img src="assets/images/categorias/suspension.webp" alt="" loading="lazy">
+            <span class="tile-tag">02</span>
+            <h3>Suspensión</h3>
+            <p>Amortiguadores, rótulas, terminales y trapecios.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile" href="catalogo.html?cat=motor">
+            <img src="assets/images/categorias/motor.webp" alt="" loading="lazy">
+            <span class="tile-tag">03</span>
+            <h3>Motor</h3>
+            <p>Distribución, bombas de agua y empaques.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile" href="catalogo.html?cat=embrague">
+            <img src="assets/images/categorias/embrague.webp" alt="" loading="lazy">
+            <span class="tile-tag">04</span>
+            <h3>Embrague</h3>
+            <p>Kits completos: plato, disco y collarín.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile" href="catalogo.html?cat=electrico">
+            <img src="assets/images/categorias/electrico.webp" alt="" loading="lazy">
+            <span class="tile-tag">05</span>
+            <h3>Eléctrico</h3>
+            <p>Alternadores, arrancadores, bobinas y bujías.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile" href="catalogo.html?cat=filtros">
+            <img src="assets/images/categorias/filtros.webp" alt="" loading="lazy">
+            <span class="tile-tag">06</span>
+            <h3>Filtros</h3>
+            <p>Aceite, combustible, aire y cabina.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile" href="catalogo.html?cat=iluminacion">
+            <img src="assets/images/categorias/iluminacion.webp" alt="" loading="lazy">
+            <span class="tile-tag">07</span>
+            <h3>Iluminación</h3>
+            <p>Faros, calaveras LED y neblineros.</p>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="tile tile-plain" href="catalogo.html">
+            <span class="tile-tag">VER TODO</span>
+            <p class="tile-count"><span data-cat-count="all">24</span><span class="sr-only"> repuestos</span></p>
+            <div>
+              <h3>Catálogo completo</h3>
+              <p>Busca por N° de parte, OEM o modelo.</p>
+            </div>
+            <span class="tile-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DESTACADOS ===================== -->
+    <section class="section section-white" id="destacados" aria-labelledby="dest-title">
+      <div class="container">
+        <div class="shelf-head reveal">
+          <div class="section-head">
+            <p class="eyebrow">Lo más cotizado</p>
+            <h2 class="h2" id="dest-title">Repuestos que no fallan.</h2>
+          </div>
+          <a class="link" href="catalogo.html">Ver todo el catálogo<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="shelf reveal" id="shelf" aria-label="Repuestos destacados" tabindex="0"></div>
+        <div class="shelf-nav">
+          <button type="button" id="shelfPrev" aria-label="Ver anteriores"><svg class="ic" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+          <button type="button" id="shelfNext" aria-label="Ver siguientes"><svg class="ic" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VIN ===================== -->
+    <section class="section section-dark" id="vin" aria-labelledby="vin-title">
+      <div class="container vin-grid">
+        <div class="reveal">
+          <p class="eyebrow">Cotiza con tu VIN</p>
+          <h2 class="h2" id="vin-title">¿No sabes qué pieza es? Tu VIN sí lo sabe.</h2>
+          <p class="intro">El número de chasis identifica el año, motor y versión exacta de tu vehículo. Con él confirmamos la pieza correcta antes de que compres.</p>
+          <ul class="vin-points">
+            <li class="vin-point">
+              <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg></span>
+              <div><h3>Compatibilidad verificada</h3><p>Revisamos el despiece oficial del fabricante.</p></div>
+            </li>
+            <li class="vin-point">
+              <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <div><h3>Respuesta en minutos</h3><p>Te escribimos por WhatsApp con opciones y precios.</p></div>
+            </li>
+            <li class="vin-point">
+              <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span>
+              <div><h3>Sin costo ni compromiso</h3><p>La consulta es gratuita.</p></div>
+            </li>
+          </ul>
+          <div class="where-card">
+            <svg class="ic" aria-hidden="true"><use href="#i-car"/></svg>
+            <div><strong>¿Dónde encuentro mi VIN?</strong>En tu Tarjeta de Identificación Vehicular (campo VIN o N° de serie), en la base del parabrisas o en el marco de la puerta del conductor.</div>
           </div>
         </div>
 
-        <!-- Columna 2: Enlaces Rápidos -->
-        <div class="footer-col">
-          <h4>Navegación</h4>
-          <ul class="footer-links">
-            <li><a href="#inicio"><i class="fa-solid fa-chevron-right"></i> Inicio</a></li>
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Catálogo de Repuestos</a></li>
-            <li><a href="#categorias"><i class="fa-solid fa-chevron-right"></i> Categorías</a></li>
-            <li><a href="#cotizar-vin"><i class="fa-solid fa-chevron-right"></i> Cotizar con VIN / Chasis</a></li>
-            <li><a href="#marcas"><i class="fa-solid fa-chevron-right"></i> Marcas que Trabajamos</a></li>
-          </ul>
+        <div class="vin-card on-dark reveal reveal-d1">
+          <h3>Consulta de compatibilidad</h3>
+          <p>Completa los datos y continúa la conversación en WhatsApp.</p>
+          <form id="vinForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="vinBrand">Marca</label>
+                <input class="input" id="vinBrand" list="brandList" placeholder="Toyota" autocomplete="off" required>
+                <datalist id="brandList"><option value="Toyota"><option value="Nissan"><option value="Hyundai"><option value="Kia"><option value="Chevrolet"><option value="Suzuki"><option value="Mitsubishi"><option value="Honda"></datalist>
+                <span class="field-error">Indica la marca.</span>
+              </div>
+              <div class="field">
+                <label for="vinModel">Modelo</label>
+                <input class="input" id="vinModel" placeholder="Hilux" autocomplete="off" required>
+                <span class="field-error">Indica el modelo.</span>
+              </div>
+              <div class="field">
+                <label for="vinYear">Año</label>
+                <input class="input" id="vinYear" inputmode="numeric" maxlength="4" placeholder="2018" autocomplete="off" required>
+                <span class="field-error">Año no válido.</span>
+              </div>
+              <div class="field">
+                <label for="vinCity">Ciudad de destino</label>
+                <input class="input" id="vinCity" placeholder="Lima, Arequipa, Trujillo…" autocomplete="address-level2" required>
+                <span class="field-error">Indica la ciudad.</span>
+              </div>
+              <div class="field full">
+                <label for="vinCode">N° de VIN / chasis</label>
+                <input class="input vin-input" id="vinCode" maxlength="17" placeholder="8AJBA3CD7J0123456" autocomplete="off" autocapitalize="characters" spellcheck="false" required aria-describedby="vinState">
+                <div class="vin-meter field-hint"><span id="vinState" aria-live="polite">Letras y números, sin I, O ni Q</span><span id="vinMeter" class="counter">0 / 17</span></div>
+                <span class="field-error">El VIN debe tener 17 caracteres válidos.</span>
+              </div>
+              <div class="field full">
+                <label for="vinParts">¿Qué repuestos necesitas?</label>
+                <textarea class="textarea" id="vinParts" rows="3" placeholder="Pastillas delanteras, amortiguadores y kit de embrague…" required></textarea>
+                <span class="field-error">Cuéntanos qué repuestos buscas.</span>
+              </div>
+              <div class="full">
+                <button class="btn btn-wa btn-lg btn-block" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Consultar por WhatsApp</button>
+              </div>
+            </div>
+          </form>
         </div>
-
-        <!-- Columna 3: Categorías Populares -->
-        <div class="footer-col">
-          <h4>Repuestos Populares</h4>
-          <ul class="footer-links">
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Pastillas de Freno Hilux</a></li>
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Amortiguadores KYB Yaris</a></li>
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Kits de Embrague Aisin</a></li>
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Discos Delanteros Navara</a></li>
-            <li><a href="#catalogo"><i class="fa-solid fa-chevron-right"></i> Filtros de Aceite y Petróleo</a></li>
-          </ul>
-        </div>
-
-        <!-- Columna 4: Datos de Contacto (EDITABLES) -->
-        <div class="footer-col">
-          <h4>Atención al Cliente</h4>
-          <ul class="footer-contact-list">
-            <li class="footer-contact-item">
-              <i class="fa-solid fa-location-dot"></i>
-              <div>
-                <strong>Dirección Almacén / Tienda:</strong>
-                <!-- DATOS FICTICIOS EDITABLES -->
-                <span>Av. Iquitos 1420, La Victoria, Lima - Perú <span class="ficticio-badge">Dato Ficticio</span></span>
-              </div>
-            </li>
-            
-            <li class="footer-contact-item">
-              <i class="fa-brands fa-whatsapp"></i>
-              <div>
-                <strong>WhatsApp de Cotizaciones:</strong>
-                <!-- TU NÚMERO REAL CON MENSAJE SIMPLE -->
-                <a href="https://wa.me/51973060599?text=Hola%20Autopartes%20Per%C3%BA,%20deseo%20consultar%20por%20un%20repuesto." target="_blank" rel="noopener noreferrer" style="color:var(--color-whatsapp); font-weight:700;">
-                  +51 973 060 599 (Atención Directa)
-                </a>
-              </div>
-            </li>
-
-            <li class="footer-contact-item">
-              <i class="fa-solid fa-phone"></i>
-              <div>
-                <strong>Central Telefónica:</strong>
-                <!-- DATOS FICTICIOS EDITABLES -->
-                <span>(01) 424-8900 <span class="ficticio-badge">Dato Ficticio</span></span>
-              </div>
-            </li>
-
-            <li class="footer-contact-item">
-              <i class="fa-solid fa-envelope"></i>
-              <div>
-                <strong>Correo Electrónico:</strong>
-                <!-- DATOS FICTICIOS EDITABLES -->
-                <span>ventas@autopartes-peru.com <span class="ficticio-badge">Dato Ficticio</span></span>
-              </div>
-            </li>
-
-            <li class="footer-contact-item">
-              <i class="fa-solid fa-clock"></i>
-              <div>
-                <strong>Horario de Atención:</strong>
-                <!-- DATOS FICTICIOS EDITABLES -->
-                <span>Lun - Vie: 8:00 AM - 6:30 PM | Sáb: 8:00 AM - 4:00 PM</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-
       </div>
+    </section>
 
-      <!-- Barra de Copyright -->
+    <!-- ===================== CÓMO COMPRAR ===================== -->
+    <section class="section section-white" id="como-comprar" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Cómo comprar</p>
+          <h2 class="h2" id="steps-title">Cotizar es así de simple.</h2>
+          <p class="intro">Sin registros ni carritos complicados. Hablas con una persona que conoce de repuestos.</p>
+        </div>
+        <ol class="steps stagger">
+          <li class="step">
+            <span class="step-num">01</span>
+            <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span>
+            <h3>Encuentra tu pieza</h3>
+            <p>Busca por N° de parte, OEM, modelo o categoría. ¿No la ves? Envíanos tu VIN.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></span>
+            <h3>Cotiza por WhatsApp</h3>
+            <p>Un clic y tu consulta llega con el nombre y código del repuesto.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></span>
+            <h3>Confirma y paga</h3>
+            <p>Te confirmamos precio, stock y plazo. Paga por transferencia, Yape o Plin.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
+            <span class="ic-wrap"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>
+            <h3>Recíbelo</h3>
+            <p>Entrega en Lima o envío por agencia a todo el Perú con guía de seguimiento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== MARCAS ===================== -->
+    <section class="section-tight" id="marcas" aria-labelledby="brands-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Marcas</p>
+          <h2 class="h2" id="brands-title">Las marcas que conoces.</h2>
+        </div>
+      </div>
+      <div class="marquee" aria-label="Marcas de vehículos">
+        <div class="marquee-track">
+          <span>Toyota</span><span>Nissan</span><span>Hyundai</span><span>Kia</span><span>Chevrolet</span><span>Suzuki</span><span>Mitsubishi</span><span>Honda</span>
+          <span aria-hidden="true">Toyota</span><span aria-hidden="true">Nissan</span><span aria-hidden="true">Hyundai</span><span aria-hidden="true">Kia</span><span aria-hidden="true">Chevrolet</span><span aria-hidden="true">Suzuki</span><span aria-hidden="true">Mitsubishi</span><span aria-hidden="true">Honda</span>
+        </div>
+      </div>
+      <div class="marquee reverse parts" aria-label="Fabricantes de repuestos">
+        <div class="marquee-track">
+          <span>KYB</span><span>AISIN</span><span>DENSO</span><span>BREMBO</span><span>VALEO</span><span>MANN-FILTER</span><span>555</span><span>AKEBONO</span><span>GATES</span><span>BANDO</span><span>TYC</span><span>DEPO</span>
+          <span aria-hidden="true">KYB</span><span aria-hidden="true">AISIN</span><span aria-hidden="true">DENSO</span><span aria-hidden="true">BREMBO</span><span aria-hidden="true">VALEO</span><span aria-hidden="true">MANN-FILTER</span><span aria-hidden="true">555</span><span aria-hidden="true">AKEBONO</span><span aria-hidden="true">GATES</span><span aria-hidden="true">BANDO</span><span aria-hidden="true">TYC</span><span aria-hidden="true">DEPO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PREGUNTAS FRECUENTES ===================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="h2" id="faq-title">Todo claro antes de comprar.</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>¿Por qué no se muestran precios?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>El precio cambia según la marca (original o alternativa certificada) y la disponibilidad del día. Al cotizar por WhatsApp te damos el mejor precio vigente y te recomendamos la opción que mejor se ajusta a tu presupuesto y uso.</p></div>
+          </details>
+          <details>
+            <summary>¿Cómo sé si el repuesto es para mi auto?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Envíanos tu VIN (17 caracteres) o una foto de tu Tarjeta de Identificación Vehicular. Verificamos en los catálogos técnicos del fabricante para entregarte la pieza exacta.</p></div>
+          </details>
+          <details>
+            <summary>¿Hacen envíos a provincias?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Sí. Despachamos a todo el Perú por Shalom, Marvisur, Olva Courier, Flores u otra agencia de tu preferencia, con guía de remisión y código de seguimiento.</p></div>
+          </details>
+          <details>
+            <summary>¿Los repuestos tienen garantía?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Todos nuestros repuestos son nuevos y sellados de fábrica, con garantía contra defectos de fabricación. Revisa la <a class="link" href="legal.html#cambios">Política de devoluciones</a>.</p></div>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar o devolver un repuesto?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Antes de enviar verificamos contigo por WhatsApp el número de parte y la compatibilidad con tu vehículo, por eso no hay cambios ni devoluciones una vez enviado el pedido. Solo devolvemos el 100 % del dinero si pagaste y el repuesto no está disponible en almacén. Más detalles en la <a class="link" href="legal.html#cambios">Política de devoluciones</a>.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué medios de pago aceptan?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Transferencia bancaria (BCP, BBVA, Interbank, Scotiabank), transferencia interbancaria (CCI), Yape y Plin. Solo pagamos a cuentas a nombre de la empresa: nunca te pediremos depositar a terceros.</p></div>
+          </details>
+          <details>
+            <summary>¿Puedo cotizar varios repuestos a la vez?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Sí. Usa el botón <strong>+</strong> en cada repuesto para armar tu lista y envíala completa por WhatsApp en un solo mensaje desde el ícono de la bolsa, arriba a la derecha.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="section section-dark cta-band" aria-labelledby="cta-title">
+      <div class="container center">
+        <h2 class="display reveal" id="cta-title">Tu repuesto, a un mensaje de distancia.</h2>
+        <div class="cta-row on-dark reveal reveal-d1">
+          <a class="btn btn-wa btn-lg" href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>Escríbenos por WhatsApp</a>
+          <a class="link" href="catalogo.html">Explorar catálogo<svg class="ic" aria-hidden="true"><use href="#i-chev-r"/></svg></a>
+        </div>
+        <p class="cta-meta reveal reveal-d2">+51 973 178 405 · <a href="mailto:ventas@autopartes-peru.com">ventas@autopartes-peru.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Autopartes Perú, inicio">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#DC2626"/><circle cx="16" cy="16" r="7.5" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="16" cy="16" r="2.4" fill="#fff"/><path d="M14 4.67A11.5 11.5 0 0 1 27.33 14" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+            <span class="brand-name"><b>AUTOPARTES</b><small>PERÚ</small></span>
+          </a>
+          <p>Repuestos originales y alternativos certificados para tu vehículo. Cotización por WhatsApp y envíos a todo el Perú.</p>
+          <a class="footer-libro" href="libro-de-reclamaciones.html" aria-label="Libro de Reclamaciones digital">
+            <svg class="ic" aria-hidden="true"><use href="#i-libro"/></svg>
+            <span class="libro-txt"><small>Libro de</small><strong>reclamaciones</strong><em>DIGITAL</em></span>
+          </a>
+        </div>
+        <div class="footer-grid">
+          <div>
+            <h2>Catálogo</h2>
+            <ul>
+              <li><a href="catalogo.html?cat=frenos">Frenos</a></li>
+              <li><a href="catalogo.html?cat=suspension">Suspensión</a></li>
+              <li><a href="catalogo.html?cat=motor">Motor</a></li>
+              <li><a href="catalogo.html?cat=embrague">Embrague</a></li>
+              <li><a href="catalogo.html?cat=electrico">Eléctrico</a></li>
+              <li><a href="catalogo.html?cat=filtros">Filtros</a></li>
+              <li><a href="catalogo.html?cat=iluminacion">Iluminación</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Ayuda</h2>
+            <ul>
+              <li><a href="index.html#como-comprar">Cómo comprar</a></li>
+              <li><a href="index.html#vin">Cotizar con VIN</a></li>
+              <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+              <li><a href="legal.html#cambios">Política de devoluciones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="legal.html#terminos">Términos y condiciones</a></li>
+              <li><a href="legal.html#privacidad">Política de privacidad</a></li>
+              <li><a href="libro-de-reclamaciones.html">Libro de Reclamaciones</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Contacto</h2>
+            <ul class="footer-contact">
+              <li><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/51973178405" data-wa-link target="_blank" rel="noopener">+51 973 178 405</a></li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:ventas@autopartes-peru.com">ventas@autopartes-peru.com</a></li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Calle Marsella 255, San Juan de Lurigancho, Lima</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Lun – Vie: 8:00 a. m. – 6:30 p. m.<br>Sáb: 8:00 a. m. – 4:00 p. m.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <p>© 2026 <strong>Autopartes Perú</strong> (autopartes-peru.com). Todos los derechos reservados.</p>
-        <p>
-          Diseñado para despliegue en <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a> | 
-          Envíos a todo el Perú
-        </p>
+        <p>© <span data-year>2026</span> Autopartes Perú. Todos los derechos reservados.</p>
+        <p>AUTOPARTES IMPORT S.A.C. · RUC 20000000009</p>
       </div>
+      <p class="footer-note">Precios y disponibilidad se confirman al cotizar por WhatsApp. Las imágenes son referenciales.</p>
     </div>
   </footer>
 
-  <!-- ======================================================================
-       12. BOTÓN FLOTANTE DE WHATSAPP (PARTE INFERIOR DERECHA)
-       ====================================================================== -->
-  <aside class="floating-wa-wrapper" aria-label="Contacto por WhatsApp">
-    
-    <!-- Mini Popup Mensaje de Bienvenida -->
-    <div class="wa-floating-popup" id="waFloatingPopup">
-      <span class="popup-close" id="closeWaPopup" title="Cerrar"><i class="fa-solid fa-xmark"></i></span>
-      <div class="popup-avatar">
-        <i class="fa-brands fa-whatsapp"></i>
-      </div>
-      <div class="popup-text">
-        <h5>¡Hola! 👋 ¿Buscas un repuesto?</h5>
-        <p>Escríbenos directamente y te cotizamos al instante.</p>
-      </div>
-    </div>
-
-    <!-- Botón Circular Principal con Efecto Pulse (Mensaje simple) -->
-    <a href="https://wa.me/51973060599?text=Hola%20Autopartes%20Per%C3%BA,%20deseo%20consultar%20por%20un%20repuesto." 
-       target="_blank" 
-       rel="noopener noreferrer" 
-       class="wa-pulse-btn" 
-       title="Chatear por WhatsApp al +51 973 060 599">
-      <i class="fa-brands fa-whatsapp"></i>
-    </a>
-  </aside>
-
-  <!-- ======================================================================
-       13. DRAWER / OFFCANVAS DE LISTA DE COTIZACIÓN MÚLTIPLE
-       ====================================================================== -->
-  <div class="drawer-overlay" id="drawerOverlay"></div>
-  
-  <div class="quote-drawer" id="quoteDrawer">
-    <div class="drawer-header">
-      <h3><i class="fa-solid fa-list-check"></i> Tu Lista de Cotización</h3>
-      <button class="btn-drawer-close" id="btnCloseDrawer" title="Cerrar panel">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-    </div>
-
-    <div class="drawer-content" id="quoteDrawerItems">
-      <!-- Inyectado por JavaScript -->
-    </div>
-
-    <div class="drawer-footer">
-      <button class="btn-send-all-wa" id="btnSendAllWa">
-        <i class="fa-brands fa-whatsapp"></i> Enviar Lista a WhatsApp
-      </button>
-      <button class="btn-clear-cart" id="btnClearCart">
-        Vaciar lista de cotización
-      </button>
-    </div>
-  </div>
-
-  <!-- ======================================================================
-       14. MODAL DE FICHA TÉCNICA / DETALLE DE PRODUCTO
-       ====================================================================== -->
-  <div class="modal-overlay" id="productModal">
-    <div class="modal-dialog">
-      <button class="btn-modal-close" id="btnCloseModal" title="Cerrar modal">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div id="modalContent">
-        <!-- Inyectado dinámicamente -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Scripts -->
+  <script src="assets/js/config.js"></script>
   <script src="assets/js/products.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 </html>
