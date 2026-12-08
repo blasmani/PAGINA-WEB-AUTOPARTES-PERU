@@ -793,8 +793,14 @@ body.menu-open { overflow: hidden; }
 .pd { display: grid; grid-template-columns: 1fr 1fr; }
 .pd-media { background: var(--color-muted); display: grid; place-items: center; padding: 48px 32px; min-height: 360px; }
 .pd-media img { width: 100%; max-width: 440px; }
-.pd-media.has-photo { padding: 0; overflow: hidden; }
-.pd-media.has-photo img { width: 100%; height: 100%; max-width: none; min-height: 380px; object-fit: cover; }
+/* La foto se muestra completa (contain) sobre el mismo gris del estudio, sin recortar la pieza */
+.pd-media.has-photo { padding: 0; overflow: hidden; background: #DCE3EB; }
+.pd-media.has-photo img {
+  width: 100%; height: auto; max-width: none; aspect-ratio: 4 / 3; object-fit: cover;
+  /* bordes superior e inferior difuminados para que la foto se funda con el panel */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+}
 .pd-info { padding: 44px 40px 36px; }
 .pd-info .p-eyebrow { margin-bottom: 10px; }
 .pd-title { font-family: var(--font-heading); font-size: clamp(24px, 3vw, 32px); font-weight: 700; letter-spacing: -.02em; line-height: 1.15; }
@@ -817,7 +823,7 @@ body.menu-open { overflow: hidden; }
   .pd { grid-template-columns: 1fr; }
   .pd-media { min-height: 0; padding: 40px 24px 24px; }
   .pd-media img { max-width: 320px; }
-  .pd-media.has-photo img { min-height: 0; aspect-ratio: 4 / 3; }
+  .pd-media.has-photo img { -webkit-mask-image: none; mask-image: none; }
   .pd-info { padding: 24px 20px 32px; }
 }
 
